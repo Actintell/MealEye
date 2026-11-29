@@ -1,0 +1,815 @@
+name_ru,name_en,kcal100,protein100,fat100,carbs100,category
+"Салат ""Оливье"" с рыбным акцентом","Salad ""Olivier"" with fish accent",203.4,3.2,17.0,8.9,lunch
+"Салат ""Дамский Оливье""","Salad ""Ladies' Olivier""",104.1,11.0,5.5,2.9,lunch
+"Салат ""Мой ответ Оливье""","Salad ""My answer to Olivier""",92.1,7.3,3.4,8.0,lunch
+Салат «Оливье по-нашему»,Salad “Olivier our way”,128.3,11.3,6.8,5.3,lunch
+"Пикантное ""Оливье""","Spicy ""Olivier""",93.7,2.5,4.9,9.9,lunch
+"Салат ""Оливье"" с секретом","Salad ""Olivier"" with a secret",78.9,4.7,1.7,11.1,lunch
+Тушеная капуста с рыбой,Stewed cabbage with fish,175.6,11.6,12.9,3.6,dinner
+"Салат ""Оливьетто""","Salad ""Olivietto""",92.5,9.9,2.9,6.6,lunch
+"Салат ""Оливье"" с курицей","Salad ""Olivier"" with chicken",101.6,11.5,3.3,6.3,lunch
+Грибная шуба,Mushroom coat,127.9,2.0,10.5,6.3,lunch
+"Закуска ""Шуба в шубе""","Snack ""Fur coat in a fur coat""",177.9,9.6,7.5,17.6,lunch
+"Салат ""Воздушная шуба""","Salad ""Air Coat""",141.7,8.0,10.1,4.7,lunch
+Чудо-шуба,Wonderful fur coat,205.4,9.0,16.6,4.7,lunch
+"""Шуба по-новому"" (вариант)","""Fur coat in a new way"" (variant)",161.0,5.5,11.1,9.9,lunch
+"Салат ""Шуба для краба""","Salad ""Fur coat for crab""",150.9,8.1,4.1,20.2,lunch
+"Салат ""Шуба""","Salad ""Shuba""",209.4,9.0,17.2,4.5,lunch
+"Салат ""Почти Шуба""","Salad ""Almost Shuba""",179.9,7.2,13.5,7.1,lunch
+"Шуба ""А-ля гриб""","Fur coat ""A la mushroom""",139.8,1.8,9.9,10.7,lunch
+"""Шуба"" по-корейски","""Fur coat"" in Korean",183.4,10.0,14.4,3.7,lunch
+"Салат ""Грибная шуба""","Salad ""Mushroom coat""",98.4,6.5,4.2,8.7,lunch
+Винегрет,Vinaigrette,51.4,2.2,0.5,9.9,lunch
+Мой винегрет,My vinaigrette,98.6,5.5,0.3,18.5,lunch
+"Салат ""Винегрет""","Salad ""Vinaigrette""",76.1,1.5,3.6,9.8,lunch
+"Винегрет ""Пикантный""","Vinaigrette ""Spicy""",119.6,3.3,8.8,5.8,lunch
+Сырники,Syrniki,146.9,15.4,3.2,14.2,breakfast
+Сырники с колбасой,Cheesecakes with sausage,168.4,11.1,5.0,19.7,breakfast
+Сырники с сюрпризом,Cheesecakes with a surprise,213.2,13.1,2.4,35.2,breakfast
+Манные мини-сырники,Semolina mini cheesecakes,187.4,10.6,1.9,31.9,breakfast
+"Сырники ""1001 вариант""","Cheesecakes ""1001 options""",234.2,12.3,6.0,33.1,breakfast
+Сырники с шоколадом,Cheesecakes with chocolate,178.3,14.3,2.2,25.5,breakfast
+Сырники из картофеля и творога,Potato and cottage cheese pancakes,127.9,9.5,1.7,18.6,breakfast
+"Сырники ""Королек""","Cheesecakes ""Korolek""",146.6,9.9,0.9,26.0,breakfast
+Сырники с ароматом ванили,Cheesecakes with vanilla flavor,275.6,11.9,15.0,23.5,breakfast
+"Сырники ""Пьяные""","Cheesecakes ""Drunk""",194.1,10.7,7.7,18.7,breakfast
+Сырники соленые,Salted cheesecakes,113.8,17.6,3.4,3.3,breakfast
+"Сырники ""Чистые ручки""","Cheesecakes ""Clean Hands""",145.2,14.8,4.1,12.5,breakfast
+Сырники банановые,Banana cheesecakes,140.3,11.9,2.5,17.7,breakfast
+"Сырники ""Золотинка""","Cheesecakes ""Zolotinka""",182.3,14.0,4.8,20.7,breakfast
+Сырники с мармеладом,Cheesecakes with marmalade,194.0,12.5,2.8,28.9,breakfast
+Сырники фруктовые,Fruit cheesecakes,155.4,10.0,2.0,24.8,breakfast
+"Сырники ""Тропиканка""","Cheesecakes ""Tropicanka""",150.9,8.1,1.6,24.9,breakfast
+"Сырники ""Любимчики""","Cheesecakes ""Favorites""",169.9,14.3,3.7,19.7,breakfast
+"Сырники ""Цветочки для дочки""","Cheesecakes ""Flowers for my daughter""",140.3,11.2,3.4,16.2,breakfast
+Сырники с морковью,Cheesecakes with carrots,133.5,12.4,2.4,15.6,breakfast
+Сырники с мюсли,Cheese pancakes with muesli,204.4,13.8,5.5,29.1,breakfast
+Бабушкины сырники,Grandma's cheesecakes,133.5,15.6,3.5,10.0,breakfast
+Омлет в глиняной чашке,Omelet in a clay cup,78.7,6.3,4.2,3.5,breakfast
+Омлет с помидорами и тeртым сыром,Omelet with tomatoes and grated cheese,80.8,4.9,4.8,4.3,breakfast
+Картофельный омлет,Potato omelet,137.4,4.9,7.1,12.9,breakfast
+Этюд с омлетом,Study with an omelet,93.2,5.6,4.6,7.3,breakfast
+Омлет с грибами,Omelette with mushrooms,73.7,6.9,3.3,3.7,breakfast
+Мясной рулет с омлетом,Meatloaf with omelet,95.7,11.1,3.2,5.9,breakfast
+Омлет грибной,Mushroom omelet,110.6,11.3,6.3,1.6,breakfast
+Омлет по-французски,French omelette,99.2,5.5,5.4,7.0,breakfast
+Зразы с омлетом,Zrazy with omelet,130.2,15.6,4.0,6.9,breakfast
+Молоки в омлете,Milk in an omelet,120.0,17.3,4.1,2.5,breakfast
+Салат омлетный,Omelette salad,194.3,7.7,8.2,21.9,breakfast
+Сытный омлет с тофу,Hearty omelette with tofu,72.8,5.0,4.5,3.1,breakfast
+Омлет с грибами по-деревенски,Country-style omelet with mushrooms,110.5,6.2,7.2,4.9,breakfast
+Омлет с колбасой и грибами,Omelette with sausage and mushrooms,137.4,9.0,10.5,1.4,breakfast
+Омлет,Omelette,90.9,7.3,5.3,3.0,breakfast
+"Омлет ""ВИП""","Omelet ""VIP""",127.4,11.6,7.8,2.0,breakfast
+Омлет с горошком,Omelette with peas,89.7,6.4,2.8,9.8,breakfast
+Омлет под шубой,Omelette under a fur coat,59.3,4.9,2.3,4.6,breakfast
+"Омлет ""Oзеро""","Omelet ""Lake""",107.7,14.1,4.1,3.4,breakfast
+Чудо-омлет,Miracle omelette,103.9,7.8,6.7,2.9,breakfast
+"Омлет ""Грибной красавец""","Omelet ""Mushroom handsome""",90.4,8.1,5.7,1.7,breakfast
+Омлет с мидиями,Omelette with mussels,123.3,12.0,7.1,2.2,breakfast
+Омлет на любителя,Omelet for everyone,149.0,10.6,10.3,3.1,breakfast
+"Блины ""По Елене""","Pancakes ""According to Elena""",115.2,3.8,2.5,19.5,breakfast
+Банановые блины,Banana pancakes,126.8,3.2,2.3,24.1,breakfast
+Оладьи с яблоком,Pancakes with apple,112.9,3.6,0.4,23.5,breakfast
+Сосиски в блинчике,Sausages in a pancake,179.4,6.4,15.5,2.9,breakfast
+Оладьи с начинкой,Pancakes with filling,187.7,2.3,2.8,38.4,breakfast
+Блинчики с капустно-морковной начинкой,Pancakes with cabbage and carrot filling,58.7,2.9,0.7,10.2,breakfast
+Банановые оладьи,Banana fritters,145.1,2.5,1.8,31.1,breakfast
+"Оладьи ""Нежные""","Pancakes ""Tender""",69.8,5.1,3.0,4.9,breakfast
+Морковно-кабачковые оладьи,Carrot and zucchini pancakes,95.6,3.8,2.1,14.8,breakfast
+Блинчики классические,Classic pancakes,168.6,5.6,5.3,25.0,breakfast
+Оладьи тыквенные,Pumpkin pancakes,109.5,4.1,1.4,22.3,breakfast
+Мясные оладьи,Meat pancakes,150.9,4.6,2.1,18.3,breakfast
+Оладьи рыбные,Fish fritters,275.7,9.4,25.3,2.6,breakfast
+Яблочные оладьи,Apple fritters,161.8,5.6,6.4,19.8,breakfast
+Манные оладьи,Semolina pancakes,167.2,6.7,8.1,16.7,breakfast
+Блинные трубочки с начинкой,Pancake rolls with filling,128.8,4.0,1.2,25.7,breakfast
+Блины кабачковые,Zucchini pancakes,109.4,4.2,1.8,18.4,breakfast
+Цуккини в рисовых блинчиках,Zucchini in rice pancakes,149.2,3.6,2.2,24.3,breakfast
+Оладьи на скорую руку,Quick pancakes,384.6,7.9,15.0,55.3,breakfast
+Блины на сгущeнном молоке,Pancakes with condensed milk,182.4,5.8,4.5,30.3,breakfast
+Оладьи из плавленых сырков,Processed cheese pancakes,155.1,18.5,5.2,8.7,breakfast
+Пшенные блины,Millet pancakes,259.0,9.0,4.4,46.3,breakfast
+"Каша ""Солнечная""","Porridge ""Sunny""",73.9,2.2,3.1,9.6,breakfast
+Яичница с гренками,Scrambled eggs with croutons,163.6,10.6,11.1,4.5,breakfast
+Яичница с помидорами,Scrambled eggs with tomatoes,106.0,6.3,7.4,3.1,breakfast
+Гречневая каша с грибами,Buckwheat porridge with mushrooms,249.6,6.2,13.5,27.7,breakfast
+"Хлеб... за пять минут, с овсяными хлопьями","Bread... in five minutes, with oatmeal",195.6,5.3,0.9,42.3,breakfast
+"Яичница ""Зимний вариант""","Scrambled eggs ""Winter version""",119.8,6.4,8.1,5.2,breakfast
+Пуховая каша,Downy porridge,127.7,6.1,2.3,21.6,breakfast
+Рисовая каша,Rice porridge,80.9,3.1,0.7,15.6,breakfast
+Каша из тыквы,Pumpkin porridge,67.1,1.4,4.3,8.0,breakfast
+"Каша из тыквы ""Мой вариант""","Pumpkin porridge ""My version""",118.8,4.6,2.6,19.7,breakfast
+Пшенная каша,Millet porridge,111.7,4.4,0.9,21.6,breakfast
+Рисовая каша с сыром,Rice porridge with cheese,187.5,5.4,4.2,31.9,breakfast
+Каша-деликатес,Porridge delicacy,109.0,3.7,2.2,19.8,breakfast
+Яичница с крабовыми палочками,Scrambled eggs with crab sticks,118.0,9.1,6.7,4.8,breakfast
+Яичница по-итальянски,Scrambled eggs Italian style,254.7,10.1,15.6,18.0,breakfast
+Каша фирменная,Branded porridge,133.4,4.1,1.2,27.1,breakfast
+Кабачковые котлеты с пшенной кашей,Zucchini cutlets with millet porridge,199.9,6.7,1.6,39.6,breakfast
+Овсяные  печенья,Oatmeal cookies,402.9,5.1,14.6,64.0,breakfast
+Каша пшенная с сухофруктами,Millet porridge with dried fruits,146.1,5.1,4.5,21.4,breakfast
+"Пшенная каша с курагой и мeдом ""Хочу ещe""",Millet porridge with dried apricots and honey “I want more”,260.5,5.1,11.6,34.3,breakfast
+"Каша ""Дружба""","Porridge ""Friendship""",106.6,3.6,2.0,18.5,breakfast
+Веселая манная каша,Merry semolina porridge,67.4,2.1,0.3,14.0,breakfast
+Запеканка картофельная,Potato casserole,70.2,3.3,1.7,10.4,breakfast
+"Яичница ""Скорый ужин""","Scrambled eggs ""Quick dinner""",123.0,7.2,9.1,3.0,breakfast
+Творожные пончики,Curd donuts,216.6,11.5,4.8,31.6,breakfast
+Творожная запеканка,Curd casserole,190.7,12.1,4.4,25.5,breakfast
+"Закуска ""Творожное рафаэлло""","Appetizer ""Curd Raffaello""",80.5,7.8,2.8,6.1,breakfast
+Куриная запеканка с сыром и яблоком,Chicken casserole with cheese and apple,131.5,13.9,6.6,4.1,breakfast
+Куриные оладьи с овсяными хлопьями,Chicken pancakes with oatmeal,152.9,13.3,6.4,11.2,breakfast
+Рыбная запеканка,Fish casserole,102.5,8.9,6.2,3.2,breakfast
+Запеканка,Casserole,156.0,8.8,7.2,13.4,breakfast
+Запеканка из макарон,Pasta casserole,93.1,3.2,4.1,4.0,breakfast
+Фруктовая корзина,Fruit basket,48.0,0.4,0.2,10.5,snack
+Кукурузная запеканка,Corn casserole,208.5,9.5,7.9,24.8,breakfast
+Запеканка с перцами в сливках,Casserole with peppers in cream,135.0,4.9,8.4,9.4,breakfast
+Творожная запеканка с яблоками,Cottage cheese casserole with apples,116.4,9.1,4.7,9.2,breakfast
+Творожно-шпинатная запеканка,Cottage cheese-spinach casserole,146.3,8.9,7.0,12.2,breakfast
+"Творожник ""Воздушный""","Cottage cheese ""Air""",213.3,11.2,11.7,15.6,breakfast
+Французская запеканка,French casserole,110.4,6.1,5.3,10.0,breakfast
+Запеканка из белокочанной капусты,White cabbage casserole,94.4,3.9,2.4,14.4,breakfast
+Запеканка с фаршированными рожками,Casserole with stuffed horns,171.2,8.1,8.9,14.6,breakfast
+"Творожная запеканка ""Нежность""","Curd casserole ""Tenderness""",134.3,10.3,3.0,16.2,breakfast
+"Картофельная запеканка ""Мечта""","Potato casserole ""Dream""",92.0,4.0,1.7,9.5,breakfast
+Быстрая запеканка,Quick casserole,90.5,1.3,1.1,12.6,breakfast
+Творожная запеканка с тыквой,Cottage cheese casserole with pumpkin,90.8,9.1,4.4,9.0,breakfast
+Запеканка с фаршем и макаронами,Casserole with minced meat and pasta,112.6,4.2,3.5,9.5,breakfast
+Творожная масса для бутербродов,Curd mass for sandwiches,188.2,7.8,15.0,5.8,breakfast
+Сливочная запеканка из кабачков,Creamy Zucchini Casserole,90.1,3.1,6.7,2.8,breakfast
+Творожные печенюшки,Curd cookies,170.4,14.5,11.4,2.3,breakfast
+Французские тосты с яйцом,French toast with egg,212.7,6.7,15.0,12.3,breakfast
+Овощные бутерброды,Vegetable sandwiches,77.9,2.9,1.0,14.7,breakfast
+"Горячий бутерброд ""Осенний привет""","Hot sandwich ""Autumn greetings""",178.8,7.1,5.4,25.1,breakfast
+Бутерброды с крабовыми палочками,Sandwiches with crab sticks,186.9,9.9,1.7,31.1,breakfast
+"Бутерброды ""Полосатые""","Sandwiches ""Striped""",409.4,3.8,40.9,6.5,breakfast
+"Горячие бутерброды ""Быстрое удовольствие""","Hot sandwiches ""Quick pleasure""",114.8,14.2,4.4,4.7,breakfast
+"Бутерброд ""Котeночек""","Sandwich ""Kitten""",92.4,8.7,5.1,2.5,breakfast
+"Ореховая заправка к мясу, салатам и бутербродам","Nut dressing for meat, salads and sandwiches",462.3,8.7,44.0,8.0,breakfast
+Бутерброды с сельдью,Sandwiches with herring,357.6,14.0,33.2,0.9,breakfast
+Американский бутербродный хлеб,American sandwich bread,105.2,0.6,8.8,5.8,breakfast
+Необычные бутерброды,Unusual sandwiches,288.6,10.4,19.1,17.8,breakfast
+"Солянка ""По-дальневосточному""","Solyanka ""Far Eastern style""",59.8,7.6,1.3,4.7,lunch
+Борщ из куриных желудочков,Chicken gizzard borscht,81.4,6.1,1.8,10.4,lunch
+Суп харчо,Kharcho soup,131.2,7.3,5.7,13.0,lunch
+"Суп ""Солянка""","Soup ""Solyanka""",62.6,4.1,2.3,5.9,lunch
+Борщ с печенью,Borscht with liver,63.3,1.9,0.1,13.8,lunch
+Солянка рыбная с морепродуктами,Fish solyanka with seafood,31.5,1.6,0.3,6.3,lunch
+Постный борщ,Lenten borscht,31.7,1.8,0.1,5.8,lunch
+Щи из квашеной капусты,Sauerkraut cabbage soup,46.8,1.8,0.1,9.8,lunch
+Харчо из говядины с орехами,Beef kharcho with nuts,278.4,17.4,22.0,3.3,lunch
+Рассольник с фрикадельками,Rassolnik with meatballs,132.7,3.7,0.4,28.7,lunch
+"Солянка ""Моя рыбонька""","Solyanka ""My little fish""",74.3,13.2,1.6,1.7,lunch
+Зелeный борщ,Green borscht,125.3,3.8,6.5,12.7,lunch
+Щи с килькой в томате,Cabbage soup with sprat in tomato,117.2,5.2,4.4,14.3,lunch
+"Солянка мясная ""Волшебный суп""","Meat Solyanka ""Magic Soup""",111.5,5.1,6.4,5.6,lunch
+Суп по мотивам харчо и солянки,Soup based on kharcho and solyanka,64.6,2.1,0.2,14.3,lunch
+Булочки к борщу или супу,Buns for borscht or soup,392.3,7.8,22.2,40.7,lunch
+Весенняя окрошка,Spring okroshka,42.2,3.6,1.2,4.0,lunch
+Рассольник по-домашнему,Homemade rassolnik,58.2,2.9,0.7,11.0,lunch
+Борщ украинский,Ukrainian borscht,102.9,8.4,4.2,7.9,lunch
+"Салат ""Итальянский"" с макаронами",Italian salad with pasta,154.5,9.9,9.6,7.3,dinner
+Окрошка на лeгкий ужин,Okroshka for a light dinner,35.6,3.4,0.2,4.9,lunch
+"Щи ""зимние""","Cabbage soup ""winter""",68.6,2.1,0.2,15.0,lunch
+"Рассольник ""Елена""","Rassolnik ""Elena""",130.9,5.5,3.9,18.4,lunch
+Рассольник с фасолью,Rassolnik with beans,133.6,4.0,5.8,16.6,lunch
+Свекольник холодный,Cold beetroot soup,67.9,2.6,2.0,10.0,lunch
+Щи постные,Lenten cabbage soup,105.2,3.1,3.7,14.9,lunch
+"Крабовый салат ""Солянка вкусностей""","Crab salad ""Solyanka of goodies""",252.9,6.7,10.6,33.0,lunch
+Окрошка семейная,Family okroshka,248.3,4.9,21.9,7.3,lunch
+Зеленый борщ в горшочках,Green borscht in pots,110.9,5.2,4.7,12.1,lunch
+Суп-шурпа из дикой утки,Wild duck soup shurpa,206.2,7.2,16.9,6.9,lunch
+Рассольник,Rassolnik,62.4,6.1,0.5,8.5,lunch
+Украинский харчо,Ukrainian kharcho,84.7,3.2,0.5,17.9,lunch
+Украинский борщ,Ukrainian borscht,65.1,5.1,1.8,7.3,lunch
+"Щи ""Шаляпинские""","Cabbage soup ""Chaliapin""",91.4,4.4,4.3,9.5,lunch
+Ода окрошке,Ode to okroshka,141.1,6.8,11.5,2.0,lunch
+Борщ из щавеля холодный,Cold sorrel borscht,63.7,2.5,0.9,11.5,lunch
+"Окрошка ""Томская"" гостиничная","Okroshka ""Tomskaya"" hotel",52.6,2.1,1.9,6.0,lunch
+Свекольник,Beetroot,58.6,4.0,2.2,5.5,lunch
+Суп солянка,Solyanka soup,69.0,6.4,3.4,3.2,lunch
+Рассольник по-польски,Rassolnik in Polish,54.1,5.0,2.0,3.7,lunch
+Борщ с опятами,Borscht with honey mushrooms,44.0,1.1,0.2,9.6,lunch
+Борщ с кальмарами и чесноком,Borscht with squid and garlic,66.6,4.4,2.0,7.9,lunch
+Основа для супа,Soup base,200.9,1.6,15.8,13.4,lunch
+Сырный суп,Cheese soup,124.9,6.3,5.1,13.2,lunch
+Самый вкусный грибной суп,The most delicious mushroom soup,96.3,3.4,0.5,19.7,lunch
+Суп-пюре из шпината,Spinach soup,41.9,1.7,2.3,3.8,lunch
+Суп из зелeного лука с сыром,Green onion soup with cheese,53.1,6.3,1.5,3.5,lunch
+Крем-суп из цуккини со сливочным сыром,Creamy zucchini soup with cream cheese,26.0,2.8,0.8,1.3,lunch
+Луковый суп,Onion soup,78.5,6.9,3.5,5.0,lunch
+Осенний крем-суп,Autumn cream soup,39.9,3.5,1.3,3.9,lunch
+"Суп ""Сырный""","Soup ""Cheese""",108.2,8.8,4.1,9.3,lunch
+Суп-лапша с грибами,Noodle soup with mushrooms,57.4,7.0,2.1,2.5,lunch
+Суп с фрикадельками,Meatball soup,87.2,1.7,0.2,14.1,lunch
+Гороховый суп с сыром,Pea soup with cheese,58.3,7.7,2.0,2.4,lunch
+Куриный суп с перловой крупой,Chicken soup with pearl barley,115.8,11.2,5.4,6.1,lunch
+Окрошка бурлацкая,Okroshka Burlatskaya,67.6,7.6,1.4,5.6,lunch
+Сырный суп с фаршем,Cheese soup with minced meat,137.2,6.7,5.3,12.5,lunch
+Суп из домашней лапши,Homemade noodle soup,133.6,13.2,6.5,5.9,lunch
+Мексиканский кукурузный суп,Mexican corn soup,112.3,11.2,1.5,13.3,lunch
+"Суп ""Дворянский""","Soup ""Noble""",32.6,3.0,0.6,4.6,lunch
+Суп-лапша,noodle soup,52.8,1.2,0.4,6.9,lunch
+"Суп ""Подбитая тыква""","Soup ""Battered pumpkin""",61.8,3.8,1.5,9.3,lunch
+Свежие подберезовики и суп из них,Fresh boletus mushrooms and their soup,65.2,2.2,0.2,13.7,lunch
+Быстрый рыбный суп,Quick fish soup,159.7,10.6,11.6,3.7,lunch
+Холодный кефирный суп,Cold kefir soup,66.8,3.5,2.6,7.4,lunch
+Тыквенный суп с чечевицей,Pumpkin soup with lentils,49.0,3.3,0.2,9.3,lunch
+Очень быстрый суп-пюре,Very quick creamy soup,66.1,2.9,0.4,12.6,lunch
+"Рыбный суп ""Без косточек""","Fish soup ""Boneless""",80.2,8.5,0.9,9.6,lunch
+Сырный суп с пельменями,Cheese soup with dumplings,124.2,5.1,5.4,13.7,lunch
+"Суп с фрикадельками ""Ностальжи""","Meatball soup ""Nostalgia""",205.8,1.1,14.0,1.9,lunch
+"Суп ""Тихий день""","Soup ""Quiet Day""",108.5,3.0,0.2,24.1,lunch
+"Салат с кальмарами ""супер""","Salad with squid ""super""",147.1,15.2,8.9,1.4,lunch
+Суп с сыром и брокколи,Cheese and broccoli soup,44.5,4.1,1.5,4.8,lunch
+Суп с куриными фрикадельками,Chicken meatball soup,101.5,11.9,1.2,9.9,lunch
+Горохово-рыбный суп,Pea and fish soup,112.8,7.7,7.7,3.2,lunch
+"Суп ""Затируха""","Soup ""Zatirukha""",87.4,5.9,2.3,10.7,lunch
+Суп из белых грибов с зеленой фасолью,Porcini mushroom soup with green beans,128.5,8.8,1.8,19.3,lunch
+Суп чесночный,Garlic soup,110.9,6.5,5.0,9.5,lunch
+Суп со стручковой фасолью и колбасками,Soup with green beans and sausages,69.4,1.9,0.7,13.9,lunch
+"Суп ""Геркулес""","Soup ""Hercules""",81.4,6.6,2.5,8.3,lunch
+"Суп ""Весеннее настроение""","Soup ""Spring Mood""",88.5,14.0,1.1,5.7,lunch
+Гороховый суп с копчеными ребрами,Pea soup with smoked ribs,162.5,7.1,9.7,12.1,lunch
+Суп-пюре из зеленого горошка,Green pea soup,122.2,5.8,8.5,5.7,lunch
+"Суп легкий ""Тритатуйчик""","Light soup ""Tritatuichik""",111.4,3.7,6.0,10.7,lunch
+Суп молочно-рыбный,Milk-fish soup,34.3,2.3,0.8,4.6,lunch
+"Суп-пюре ""Сельдерейка""","Cream soup ""Celery""",81.1,2.0,3.1,11.9,lunch
+Суп-пюре из горошка и окорока,Pea and ham soup,66.9,4.5,2.0,8.0,lunch
+Сырный суп с фрикадельками,Cheese soup with meatballs,110.0,5.7,2.7,9.6,lunch
+Рисовый салат с курицей,Rice salad with chicken,218.1,14.4,13.1,11.2,lunch
+Салат из кальмаров с грибами,Squid salad with mushrooms,67.8,9.3,1.9,4.1,lunch
+Салат из крабовых палочек со свеклой,Salad of crab sticks with beets,111.1,3.8,5.6,11.4,lunch
+"Салат ""Черепашка""","Salad ""Turtle""",113.3,16.5,3.1,5.4,lunch
+Рулет из лаваша с салатом,Lavash roll with salad,152.5,7.0,3.1,25.4,lunch
+Салат с копченой скумбрией,Salad with smoked mackerel,132.4,10.9,6.6,7.1,lunch
+Салат с креветками,Shrimp salad,95.5,12.8,4.2,1.7,lunch
+"Салат ""Славик""","Salad ""Slavik""",50.1,1.2,1.9,6.9,lunch
+"Салат ""Витаминка""","Salad ""Vitaminka""",173.5,9.3,9.2,13.6,lunch
+Куриный салат с грибами,Chicken salad with mushrooms,106.0,12.1,4.9,3.1,lunch
+"Салат ""Средиземноморье""",Mediterranean salad,43.2,2.5,2.1,3.7,lunch
+"Салат ""Рыбная королева""","Salad ""Fish Queen""",122.0,18.2,4.6,1.8,lunch
+Слоеный куриный салат с карри и ананасами,Layered chicken salad with curry and pineapple,130.7,10.2,7.5,4.9,lunch
+"Салат ""Мимоза"" из лосося с сыром",Salmon Mimosa Salad with Cheese,150.1,15.2,8.6,2.1,lunch
+Салат из картофеля и кокосового ореха,Potato and Coconut Salad,103.4,2.0,3.6,15.4,lunch
+"Салат ""Деликатесный""","Salad ""Delicacy""",83.2,3.9,4.1,7.6,lunch
+"Салат ""Цезарь""",Caesar salad,115.0,1.7,8.5,8.5,lunch
+"Салат ""Черепаха""","Salad ""Turtle""",145.5,14.1,6.8,6.8,lunch
+"Салат ""Дамский каприз""","Salad ""Lady's whim""",255.8,7.0,15.0,22.9,lunch
+"Салат ""Смертельный номер""","Salad ""Deadly Number""",103.7,7.4,6.1,5.0,lunch
+"Салат ""Малахитовый браслет""","Salad ""Malachite bracelet""",197.3,8.0,8.6,22.3,lunch
+"Салат ""Тропический""","Salad ""Tropical""",223.3,13.4,7.6,25.1,lunch
+"Салат ""Мимоза"" с крабовыми палочками",Mimosa salad with crab sticks,387.7,4.0,39.1,4.1,lunch
+"Салат ""Подсолнух-2 ""","Salad ""Sunflower-2""",156.7,10.6,4.2,18.9,lunch
+"Салат ""Импровизация""","Salad ""Improvisation""",116.1,12.7,6.6,1.0,lunch
+"Салат ""Гурман""","Salad ""Gourmet""",182.1,12.1,6.3,19.1,lunch
+"Салат со шпротами ""Цветок""","Salad with sprats ""Flower""",217.2,10.1,10.2,21.4,lunch
+Салат с фасолью и кукурузой,Salad with beans and corn,214.7,7.5,6.0,33.0,lunch
+"Салат ""Оригинальный""","Salad ""Original""",91.2,13.0,3.7,1.5,lunch
+Салат из креветок и шампиньонов,Shrimp and champignon salad,165.1,11.1,1.6,25.1,lunch
+"Салат ""Привет от Нептуна""","Salad ""Greetings from Neptune""",105.5,16.3,3.0,3.2,lunch
+"Салат ""Весенний""","Salad ""Spring""",28.3,1.8,0.3,4.8,lunch
+"Салат ""Подсолнух""",Sunflower salad,228.3,5.1,18.7,9.6,lunch
+"Салат с орехами ""Весенний""","Salad with nuts ""Spring""",57.2,2.0,3.0,6.3,lunch
+"Слоеный салат ""Вдохновение""","Layered salad ""Inspiration""",70.3,4.2,1.6,9.6,lunch
+"Салат ""Тунец под шубой""","Salad ""Tuna under a fur coat""",100.7,10.4,3.0,8.2,lunch
+"Салат ""Нежность""","Salad ""Tenderness""",94.1,7.0,2.8,9.9,lunch
+Салат «Новые Васюки»,Salad “New Vasyuki”,103.5,10.2,5.9,1.9,lunch
+Салат из маринованной зелeной фасоли,Pickled green bean salad,35.6,2.7,1.5,3.1,lunch
+"Салат ""Трава под снегом""","Salad ""Grass under the snow""",316.1,10.6,29.2,2.3,lunch
+"Салат ""Бриз""","Salad ""Breeze""",109.1,10.5,2.3,11.6,lunch
+Салат фасолевый с сухариками,Bean salad with croutons,355.9,11.6,19.4,33.2,lunch
+"Салат слоеный ""Рыбки в речке""","Puff salad ""Fish in the river""",173.3,10.4,10.1,10.4,lunch
+Салат с тунцом и солеными огурцами,Salad with tuna and pickles,172.3,6.8,10.6,11.9,lunch
+Салат с сельдью и картофелем,Salad with herring and potatoes,160.6,9.5,4.7,20.3,lunch
+"Салат ""Бригантина""","Salad ""Brigantine""",113.2,9.7,6.0,5.5,lunch
+"Салат ""Сельдь под шубой""","Salad ""Herring under a fur coat""",157.9,11.6,10.0,5.7,lunch
+Легкий салат с крекером,Light salad with crackers,262.2,7.8,19.1,19.2,lunch
+"Салат ""Нежный""","Salad ""Tender""",98.6,9.3,5.7,2.8,lunch
+"Салат куриный ""Экспромт""","Chicken salad ""Impromptu""",83.6,4.0,5.1,5.0,lunch
+"Салат ""Дубравушка""","Salad ""Dubravushka""",164.2,10.4,2.8,24.6,lunch
+Котлеты куриные,Chicken cutlets,126.0,11.2,2.6,13.8,dinner
+Котлеты из куриной грудки,Chicken breast cutlets,149.6,17.8,5.6,6.6,dinner
+Рыбные котлеты,Fish cutlets,141.5,14.7,4.3,11.4,dinner
+Рыбные зразы,Fish zrazy,117.6,11.3,2.7,12.0,dinner
+Куриные котлеты с начинкой из чернослива,Chicken cutlets stuffed with prunes,211.2,16.6,10.1,14.2,dinner
+Котлеты индюшиные с сыром и маслом,Turkey cutlets with cheese and butter,199.0,5.5,2.5,37.5,dinner
+Мои рыбные зразы,My fish eyes,95.5,14.4,3.8,1.3,dinner
+"""Крабовые"" котлеты","""Crab"" cutlets",121.2,13.9,4.3,6.7,dinner
+Рыбные котлеты для детей,Fish cutlets for children,133.4,4.4,5.6,16.4,dinner
+Котлетки из геркулеса,Rolled oats cutlets,132.6,4.8,6.2,14.3,dinner
+Котлеты из квашеной капусты,Sauerkraut cutlets,250.6,7.5,2.3,50.8,dinner
+Грибные котлеты,Mushroom cutlets,84.9,5.0,1.7,13.0,dinner
+Запеченный картофель и котлеты,Baked potatoes and cutlets,141.6,1.4,6.8,8.4,dinner
+"Котлеты ""Утренняя фантазия""","Cutlets ""Morning Fantasy""",155.0,10.6,11.5,6.9,dinner
+Рыбные котлетки в смачной панировке,Fish cutlets in savory breading,228.0,7.5,1.9,47.4,dinner
+Картофельные зразы,Potato zrazy,98.7,1.7,0.4,15.3,dinner
+Французские котлеты,French cutlets,148.9,16.3,4.7,9.4,dinner
+Котлеты по-албански,Albanian cutlets,243.8,10.4,17.7,10.5,dinner
+Котлетки куриные от Анютки,Chicken cutlets from Anyutka,143.5,17.0,4.8,7.0,dinner
+"Котлеты в ""тулупе""",Cutlets in a sheepskin coat,214.7,14.5,9.0,18.0,dinner
+Котлеты из сельди,Herring cutlets,186.2,13.2,12.1,6.3,dinner
+Куриные котлеты,Chicken cutlets,126.2,14.9,6.9,1.0,dinner
+Котлетки из тунца,Tuna cutlets,189.5,11.6,12.8,7.1,dinner
+Котлеты в слоеном тесте,Cutlets in puff pastry,328.0,4.2,15.1,26.5,dinner
+Тефтели в соусе,Meatballs in sauce,269.7,2.2,24.6,10.4,dinner
+Картофельные зразы с грибами,Potato zrazy with mushrooms,77.0,3.6,1.6,11.9,dinner
+Простые куриные котлеты,Simple chicken cutlets,118.1,19.2,2.0,4.7,dinner
+Овощные котлеты,Vegetable cutlets,112.2,3.7,4.2,14.7,dinner
+Куриные котлетки на пару,Steamed chicken cutlets,179.0,19.9,10.7,0.6,dinner
+Котлетки из кальмара,Squid cutlets,102.2,15.2,3.4,2.8,dinner
+Морковные котлеты,Carrot cutlets,124.2,4.8,1.1,23.9,dinner
+"Котлетка ""Паучок""","Cutlet ""Spider""",176.7,5.6,3.5,15.6,dinner
+"Рыбные котлеты ""Изумительные""","Fish cutlets ""Amazing""",191.4,13.7,13.7,3.3,dinner
+Котлеты из консервов,Canned cutlets,180.0,7.5,7.1,21.4,dinner
+Гречневые котлеты,Buckwheat cutlets,330.7,15.8,10.0,45.8,dinner
+Грибные тефтели,Mushroom meatballs,85.9,3.5,0.9,16.3,dinner
+Сырно-рисовые котлеты,Cheese and rice cutlets,233.6,10.2,3.5,40.8,dinner
+"Рыбные котлеты ""Ассорти""","Fish cutlets ""Assorted""",95.6,15.0,4.0,0.0,dinner
+Котлеты из лосося,Salmon cutlets,218.9,13.8,10.8,14.6,dinner
+"Тефтели ""Полонез""","Meatballs ""Polonaise""",229.0,8.8,4.2,39.1,dinner
+"Салат ""Ежик гранатовый""","Salad ""Hedgehog pomegranate""",62.2,6.8,1.7,5.1,dinner
+Луковые котлеты,Onion cutlets,112.1,4.2,1.3,22.2,dinner
+"Котлеты ""Дебют сардины""","Cutlets ""Sardine Debut""",172.1,7.9,5.9,21.9,dinner
+Рубленые котлеты из куриного филе,Chopped chicken cutlets,106.5,19.9,1.4,2.3,dinner
+"Куриные котлетки ""Утро в курятнике""","Chicken cutlets ""Morning in the chicken coop""",188.3,12.2,5.8,21.5,dinner
+Отбивные в сырной панировке,Cheese breaded chops,241.7,14.9,11.9,20.1,dinner
+"Котлетки почти ""Киевские""","Almost ""Kyiv"" cutlets",213.7,12.2,11.2,10.2,dinner
+"Котлеты ""Сытный краб""",Hearty crab cutlets,106.3,10.8,3.3,8.3,dinner
+"Куриные котлеты ""Ежик""","Chicken cutlets ""Hedgehog""",225.1,15.2,7.8,21.7,dinner
+"Котлеты ""Кризис""","Cutlets ""Crisis""",77.3,2.8,1.1,14.3,dinner
+Капустные котлеты или капустный паштет,Cabbage cutlets or cabbage pate,110.7,3.5,6.9,8.9,dinner
+"Котлеты  ""Бефстроганов""","Cutlets ""Beef Stroganoff""",198.5,12.0,12.2,10.7,dinner
+Куриные котлетки,Chicken cutlets,124.1,18.6,2.2,5.5,dinner
+Куриные котлетки с зеленью,Chicken cutlets with herbs,135.2,14.1,6.9,4.0,dinner
+Куриные котлеты с печенью и яблоком,Chicken cutlets with liver and apple,147.0,12.0,6.7,9.1,dinner
+"Закуска-украшение ""Ежик""","Snack-decoration ""Hedgehog""",98.7,1.7,5.3,6.1,dinner
+Рыбные котлеты по-алефнюньски,Fish cutlets in Alefnyun style,175.4,12.0,12.0,5.5,dinner
+Котлетки шарики,Cutlet balls,325.7,1.4,28.5,1.0,dinner
+"Котлеты ""Сытный отдых у моря""","Cutlets ""Nourishing holiday by the sea""",177.6,6.8,7.8,9.6,dinner
+"Котлеты рыбные ""Ассорти""","Fish cutlets ""Assorted""",201.7,7.2,1.1,39.8,dinner
+"Котлеты рыбные ""ОБС""","Fish cutlets ""OBS""",126.3,15.0,5.1,5.4,dinner
+"""Выгодные"" котлеты","""Profitable"" cutlets",175.7,8.3,6.9,20.2,dinner
+Котлеты с черносливом,Cutlets with prunes,180.0,17.0,6.8,11.2,dinner
+Отбивные из курицы,Chicken chops,86.8,4.1,4.8,7.7,dinner
+"Гречневые котлеты ""Весeлые подружайки""","Buckwheat cutlets ""Merry Friends""",202.7,8.8,7.3,26.8,dinner
+Котлеты по-киевски,Chicken Kiev,190.7,15.0,13.6,1.4,dinner
+Рыбные котлетки,Fish cutlets,90.0,15.3,2.6,1.4,dinner
+Куриные рулетики с сыром,Chicken rolls with cheese,132.0,20.4,4.4,2.8,dinner
+Куриные грудки с начинкой,Chicken breasts with stuffing,100.2,18.7,2.5,1.0,dinner
+Свинина по-гусарски,Pork in hussar style,180.4,10.3,12.3,6.9,dinner
+"Куриная грудка в сухарях, фаршированная сыром","Chicken breast in bread crumbs, stuffed with cheese",150.4,19.8,3.9,9.3,dinner
+"Жаркое ""Апельсиновое""","Roast ""Orange""",161.3,8.3,12.1,5.2,dinner
+Быстрый гуляш с сосисками,Quick goulash with sausages,115.2,3.0,6.6,11.1,dinner
+Хе из куриных сердечек,Heh from chicken hearts,291.7,9.8,27.5,1.4,dinner
+Отбивные куриные,Chicken chops,89.0,16.4,1.8,0.1,dinner
+Рулет с сюрпризом из куриного мяса,Chicken surprise roll,132.5,15.2,6.0,3.9,dinner
+"Свинина, тушенная с черносливом и яблоками",Pork stewed with prunes and apples,210.1,10.6,14.0,11.1,dinner
+Тeплый салат с куриной печенью,Warm salad with chicken liver,63.7,3.8,1.7,8.5,dinner
+Свинина в сливочно-грибном соусе,Pork in creamy mushroom sauce,178.4,7.3,14.1,1.8,dinner
+Куриные ножки «Crispy» в йогурте,Chicken legs “Crispy” in yogurt,192.9,17.7,12.4,2.5,dinner
+Свиное жаркое в горшочках,Pork roast in pots,111.0,5.9,4.7,11.6,dinner
+Голубцы в сметанном соусе,Stuffed cabbage rolls in sour cream sauce,61.9,2.6,0.4,12.0,dinner
+"Рис ""Любимый"" с куриными грудками и грибами","Rice ""Favorite"" with chicken breasts and mushrooms",145.8,16.0,5.8,7.5,dinner
+Тушеная капуста с индейкой,Stewed cabbage with turkey,46.1,6.1,0.3,4.5,dinner
+"Куриные кармашки ""Наслаждение""","Chicken pockets ""Pleasure""",146.1,13.9,9.4,1.1,dinner
+"Пирожки ""Куриные ножки""","Pies ""Chicken legs""",233.1,7.4,1.6,48.7,dinner
+"Свинина ""Сытый поросенок""","Pork ""Fed pig""",111.5,4.5,5.9,10.3,dinner
+Жаркое из телятины с вишней,Roast veal with cherries,112.4,13.5,3.7,5.2,dinner
+Куриные крылышки на вертеле,Chicken wings on a spit,197.6,18.4,13.6,0.6,dinner
+"Говядина ""Огурчики по-тираспольски""","Beef ""Cucumbers Tiraspol style""",215.2,15.7,15.2,4.5,dinner
+Куриная печень с картофелем и ветчиной,Chicken liver with potatoes and ham,181.3,10.3,12.1,8.0,dinner
+Куриные рулетики с беконом,Chicken rolls with bacon,180.5,23.0,9.1,0.4,dinner
+Свинина по-баварски,Pork in Bavarian style,151.7,8.6,11.2,4.7,dinner
+Говядина с киви,Beef with kiwi,179.5,13.6,11.0,6.8,dinner
+Рулетики из говядины с квашеной капустой,Beef rolls with sauerkraut,151.6,11.2,8.7,7.3,dinner
+Салат из проростков фасоли с куриным филе,Bean sprout salad with chicken fillet,226.3,14.6,6.6,27.2,dinner
+Куриные желудки в горшочке,Chicken gizzards in a pot,119.8,7.0,5.3,11.3,dinner
+Куриный рулет,Chicken roll,116.4,17.3,3.7,3.6,dinner
+Салат с куриной печенью и грибами,Salad with chicken liver and mushrooms,99.7,9.2,6.0,2.1,dinner
+Говядина с брокколи по-китайски,Chinese beef with broccoli,184.8,13.2,11.4,6.7,dinner
+"Тыквенный гуляш  ""Осенний""","Pumpkin goulash ""Autumn""",70.2,2.4,0.7,15.7,dinner
+Свинина с базиликом по-итальянски,Pork with basil Italian style,199.2,13.7,14.1,4.9,dinner
+"Куриные ножки ""Мумия""","Chicken legs ""Mummy""",182.8,20.9,10.7,0.6,dinner
+"Жаркое ""Лесные угодья""","Roast ""Woodlands""",137.3,5.0,8.8,9.6,dinner
+"Куриное филе ""Жабки""","Chicken fillet ""Zhabki""",153.0,14.7,5.9,9.5,dinner
+Куриные биточки,Chicken balls,165.3,11.8,5.0,17.3,dinner
+Куриные рулеты с плавленым сыром и курагой,Chicken rolls with melted cheese and dried apricots,136.5,20.5,2.7,7.4,dinner
+"Куриный рулет ""Трио""","Chicken roll ""Trio""",135.3,13.8,4.6,9.8,dinner
+Куриные кордон блю,Chicken cordon bleu,84.1,16.3,1.6,1.5,dinner
+Закуска из куриных сердечек и перцев в медовом маринаде,Appetizer of chicken hearts and peppers in honey marinade,153.9,9.2,11.3,3.8,dinner
+Свинина с макаронами по-быстрому,Quick pork with pasta,195.3,1.3,18.2,7.3,dinner
+Запеченые куриные ножки по-американски,American baked chicken legs,225.8,18.5,15.5,3.0,dinner
+"Куриная грудка в слойке ""Башмак охотника""","Chicken breast in puff pastry ""Hunter's Shoe""",148.4,19.0,4.9,7.6,dinner
+Куриные голени с сыром в тесте,Chicken drumsticks with cheese in dough,213.6,17.2,12.0,9.8,dinner
+Куриный салат с кальмарами и грибами,Chicken salad with squid and mushrooms,160.3,8.0,12.9,3.2,dinner
+Грибной холодник с говядиной,Mushroom cold soup with beef,50.6,5.1,2.1,2.3,dinner
+"Свинина, запеченная в духовке",Pork baked in the oven,255.5,13.1,19.7,7.1,dinner
+Куриные ножки запеченные,Baked chicken legs,151.8,14.7,7.3,6.8,dinner
+Слойки с куриной печенью,Puff pastries with chicken liver,205.8,9.2,12.1,18.8,dinner
+Жаркое лесника,Forester's Roast,145.6,2.1,8.3,8.3,dinner
+Пикантная свинина,Spicy pork,215.9,11.7,14.3,10.5,dinner
+"Куриная печень с медом ""Золотая мечта""","Chicken liver with honey ""Golden Dream""",117.5,11.2,5.9,4.9,dinner
+Куриная грудка в сметанно-чесночном соусе,Chicken breast in sour cream and garlic sauce,115.4,22.8,2.0,1.7,dinner
+Салат куриный с шампиньонами и орехами,Chicken salad with champignons and nuts,166.6,15.3,10.1,3.8,dinner
+Куриное филе в нежном виноградном соусе,Chicken fillet in delicate grape sauce,149.6,20.0,6.5,1.3,dinner
+Жаркое из цыпленка с картофелем в лимонно-сливовом соусе,Roast chicken with potatoes in lemon-plum sauce,116.6,11.2,4.3,8.2,dinner
+Тушеные голубцы,Stewed cabbage rolls,51.8,1.5,0.2,6.4,dinner
+Салат из лечо с говядиной,Lecho salad with beef,105.2,7.9,5.6,6.0,dinner
+Тушеная капуста по-домашнему,Homemade stewed cabbage,52.6,2.9,2.6,4.6,dinner
+Новый взгляд на пельмени,A new look at dumplings,238.9,12.7,11.3,21.5,dinner
+Совсем ленивые вареники,Very lazy dumplings,202.8,8.8,11.5,15.8,dinner
+Любимые вареники,Favorite dumplings,176.6,9.4,1.3,31.9,dinner
+Тушеные окорочка,Braised chicken legs,163.2,18.4,9.4,1.7,dinner
+Свинина с вяленой вишней,Pork with dried cherries,220.8,13.3,18.0,1.8,dinner
+"Рагу ""Сытый желудок""","Stew ""Full Stomach""",103.8,8.9,2.9,10.6,dinner
+"Экспресс - рецепт для ленивых ""Запечeнные пельмени""",Express recipe for the lazy “Baked dumplings”,280.1,12.4,15.4,23.0,dinner
+Вареники с вишней,Dumplings with cherries,112.7,3.4,10.2,1.4,dinner
+Тушеный картофель с сушеными лесными грибами,Stewed potatoes with dried wild mushrooms,141.9,2.5,11.8,6.3,dinner
+"Рулетики из индейки ""Сказки востока""","Turkey rolls ""Tales of the East""",195.7,16.1,8.9,14.0,dinner
+Скумбрия в сливочном соусе с тушеными грибами,Mackerel in creamy sauce with stewed mushrooms,158.9,8.3,10.9,8.7,dinner
+Украинские вареники с картофелем и шкварками,Ukrainian dumplings with potatoes and cracklings,292.2,4.4,19.2,26.6,dinner
+Рагу из рукава,Stew from the sleeve,170.0,3.7,14.8,4.4,dinner
+Капуста тушеная с колбасой,Stewed cabbage with sausage,64.0,2.5,3.0,7.4,dinner
+"Мясо, тушеное с изюмом",Meat stewed with raisins,81.7,12.7,1.5,2.6,dinner
+Медовые рeбрышки с тушеной кислой капустой,Honey ribs with stewed sauerkraut,320.0,14.8,29.2,0.5,dinner
+Рагу с тушенкой,Stew with stew,124.3,6.4,5.9,11.4,dinner
+Макароны по-флотски,Navy pasta,171.1,2.8,4.9,14.8,dinner
+Тушеная капуста,Stewed cabbage,57.3,4.5,2.6,4.2,dinner
+Кальмары тушеные,Stewed squid,102.2,15.4,3.3,2.7,dinner
+Гречка с грибами в горшочке,Buckwheat with mushrooms in a pot,71.3,3.0,5.3,3.7,dinner
+Узбекский плов,Uzbek pilaf,163.6,1.7,8.6,12.1,dinner
+Запеканка из цветной капусты с макаронами,Запеканка из цветной капусты с макаронами,98.7,4.9,3.1,13.0,dinner
+Тушеная капуста с фаршем,Stewed cabbage with minced meat,50.3,1.3,0.7,4.5,dinner
+Плов с помидорами,Pilaf with tomatoes,141.4,4.1,1.2,28.8,dinner
+Макароны чили с  сушеными помидорами,Макароны чили с  сушеными помидорами,172.0,3.2,10.0,17.0,dinner
+Овощное рагу с грибами,Vegetable stew with mushrooms,46.8,1.4,2.7,3.4,dinner
+"Гречка ""Мужская фантазия""","Buckwheat ""Male Fantasy""",208.4,7.7,10.0,22.9,dinner
+Печень тушеная,Stewed liver,103.4,10.9,4.3,5.6,dinner
+Запеканка пельменно-овощная -2,Запеканка пельменно-овощная -2,254.0,11.7,16.4,15.0,dinner
+Макарончики для любимого мужа,Макарончики для любимого мужа,120.9,9.8,1.0,17.5,dinner
+"Тушеный минтай ""Ментхэтeрим"" с редькой","Тушеный минтай ""Ментхэтeрим"" с редькой",83.3,8.6,1.5,9.1,dinner
+Плов с бараниной,Pilaf with lamb,305.3,7.2,27.2,18.2,dinner
+"Мясо, тушенное в квасе",Meat stewed in kvass,117.7,6.5,8.3,4.0,dinner
+Рагу из ребрышек,Rib stew,168.2,6.9,11.0,10.9,dinner
+Плов из духовки с курицей  диетический,Плов из духовки с курицей  диетический,181.1,13.7,4.5,21.1,dinner
+Плов с черносливом и чесноком,Плов с черносливом и чесноком,69.5,8.4,1.8,5.2,dinner
+"Салат ""Макаронная фантазия""","Салат ""Макаронная фантазия""",260.5,11.1,13.3,24.3,dinner
+Тушеные овощи,Stewed vegetables,73.9,1.1,0.7,19.0,dinner
+Суп с гречкой,Buckwheat soup,151.6,4.7,2.1,30.0,dinner
+Тушеный картофель с говяжьими рeбрами,Тушеный картофель с говяжьими рeбрами,163.9,11.0,10.2,6.0,dinner
+Полу-плов,Semi-pilaf,178.7,14.4,8.8,10.9,dinner
+"Пельмени ""Огонек""","Dumplings ""Ogonyok""",213.8,7.5,12.0,19.4,dinner
+Плов из баранины,Lamb pilaf,133.4,7.4,7.2,19.9,dinner
+"Запеканка ""Макароны на рыбалке""","Casserole ""Fishing Pasta""",128.4,8.7,6.3,9.2,dinner
+Мой плов в духовке,My pilaf in the oven,188.3,11.3,6.4,21.5,dinner
+"Рагу ""Папино""","Stew ""Papineau""",114.8,5.8,5.4,11.2,dinner
+Вегетарианский плов,Vegetarian pilaf,253.5,11.9,1.8,47.3,dinner
+"Макароны ""Золотой гребешок""","Pasta ""Golden Scallop""",115.6,9.6,1.4,14.8,dinner
+Запеченные макароны с сыром,Baked Mac and Cheese,164.1,6.9,6.1,20.0,dinner
+Плов в горшочке,Pilaf in a pot,95.5,6.6,2.2,11.8,dinner
+Лосось с овощами в слоеном тесте,Salmon with vegetables in puff pastry,155.7,11.7,8.5,8.0,dinner
+Рыба в сыре,Fish in cheese,165.7,6.6,13.6,4.6,dinner
+"Икра ""Золотая рыбка""","Caviar ""Goldfish""",236.1,10.9,11.2,23.5,dinner
+Рыба с овощами,Fish with vegetables,52.4,1.4,0.1,11.8,dinner
+Рыба на овощной подушке,Fish on a bed of vegetables,99.8,6.7,6.3,4.2,dinner
+Рыба по-купчински,Fish in Kupchinsky style,75.7,8.8,3.3,3.0,dinner
+Рыба в картофельной корочке,Fish in potato crust,177.9,6.6,9.8,15.7,dinner
+"Тушеное сердце "" Обед за три часа""","Braised heart ""Lunch in three hours""",134.7,12.3,7.9,4.0,dinner
+Макароны с зеленью и сыром,Macaroni with greens and cheese,166.3,14.3,10.8,3.4,dinner
+Рыба в фольге с грибами,Fish in foil with mushrooms,80.4,15.5,1.9,0.6,dinner
+Рыба в фольге с кабачками,Fish in foil with zucchini,81.1,15.6,1.8,0.5,dinner
+Закусочный рулет из красной рыбы,Red fish appetizer roll,150.5,25.0,5.9,0.0,dinner
+Красная рыба с яблоками,Red fish with apples,50.4,0.8,2.3,6.9,dinner
+Рыба в винном маринаде,Fish in wine marinade,86.9,15.6,1.8,1.2,dinner
+Рыбный рулет-суфле с перично-грибной начинкой,Fish roll soufflé with pepper and mushroom filling,108.9,10.0,7.1,1.8,dinner
+Рыбные рулетики с яблоком,Fish rolls with apple,92.9,8.2,2.1,10.5,dinner
+"Ленивые пельмени ""Розы""","Lazy dumplings ""Roses""",315.6,9.4,2.2,65.4,dinner
+Просто рыба с овощами,Just fish with vegetables,278.2,4.8,14.8,30.8,dinner
+Рыбное,Rybnoe,89.6,10.9,4.0,2.7,dinner
+"Рулет ""Лосось по-царски""","Roll ""Salmon Royal""",185.0,10.6,14.9,1.4,dinner
+Запеканка рыбная,Fish casserole,83.1,7.6,2.7,10.8,dinner
+"Рыба в духовке ""Самаки харра""","Fish in the oven ""Samaki Harra""",88.0,17.5,2.0,0.0,dinner
+Рыбацкий Наполеон,Fisherman Napoleon,195.8,12.6,10.4,13.5,dinner
+Бродильная рыба,Fermented fish,82.9,10.6,2.0,0.9,dinner
+Царский салатик из рыбы,Royal fish salad,205.0,15.1,15.6,0.3,dinner
+Слоенка с рыбой,Puff pastry with fish,354.3,6.8,19.7,40.8,dinner
+Белая рыба на пару,Steamed white fish,82.4,11.6,1.3,4.4,dinner
+Рыба в суфле,Fish in soufflé,224.1,7.4,14.1,17.0,dinner
+Рыба панированая с орехами,Breaded fish with nuts,164.1,14.7,9.8,4.8,dinner
+Рыба в томатно-яблочном соусе,Fish in tomato-apple sauce,54.7,4.7,1.1,6.8,dinner
+Рыба в ананасе,Fish in pineapple,97.0,19.2,2.1,0.0,dinner
+Рыба по-осеннему,Fish in autumn,69.6,11.1,1.3,3.9,dinner
+"Запеченная цветная капуста ""Капустная горка""","Baked cauliflower ""Cabbage Hill""",106.5,4.5,4.5,12.6,dinner
+Сельдь с овощным гарниром,Herring with vegetable garnish,163.5,13.4,10.7,3.5,dinner
+Рулет из лаваша с овощами по-корейски,Korean-style lavash roll with vegetables,178.2,4.5,5.5,31.7,dinner
+"Овощной салат ""Витаминная радуга""","Vegetable salad ""Vitamin rainbow""",41.0,1.6,1.6,5.0,dinner
+Тыква запеченная,Baked pumpkin,66.2,2.1,1.2,13.6,dinner
+"Форель, фаршированная овощным рататуем",Trout stuffed with vegetable ratatouille,49.1,5.4,0.6,5.9,dinner
+Салат овощной с креветками,Vegetable salad with shrimp,66.0,5.3,0.6,10.0,dinner
+Салат с курицей и овощами,Salad with chicken and vegetables,135.7,10.5,8.0,5.4,dinner
+Запеченный картофель с сырным колпачком,Baked potato with cheese cap,76.8,1.7,1.3,14.5,dinner
+Курочка запеченая в рукаве с овощами,Chicken baked in a sleeve with vegetables,185.0,21.3,11.0,0.1,dinner
+Овощной гарнир,Vegetable side dish,127.9,5.6,6.5,11.0,dinner
+"Запеканка ""Творожно-морковно-яблочная""","Casserole ""Cottage cheese-carrot-apple""",141.4,11.7,2.9,17.0,dinner
+Запеканка с каннеллони,Cannelloni casserole,136.0,8.3,5.5,13.3,dinner
+Запеченный картофель с аджикой,Baked potatoes with adjika,124.9,2.2,6.4,14.8,dinner
+Картофель запеченный в горшочке,Potatoes baked in a pot,88.1,8.1,3.6,6.0,dinner
+"Овощной салат с сыром,  яблоками и редькой","Vegetable salad with cheese, apples and radishes",148.2,4.5,10.5,8.8,dinner
+"Брокколи и цветная капуста, запеченные в сырном соусе",Broccoli and cauliflower baked in cheese sauce,155.0,7.1,8.4,13.0,dinner
+"Картофельная запеканка ""Мусака""","Potato casserole ""Moussaka""",49.0,1.6,0.1,10.7,dinner
+Жареная рыба с печеным картофелем,Fried fish with baked potatoes,87.6,9.7,1.1,9.8,dinner
+Овощной салат с горбушей и виноградом,Vegetable salad with pink salmon and grapes,125.0,8.6,6.7,7.9,dinner
+"Запеканка ""Зимняя""","Casserole ""Winter""",87.4,12.5,1.5,5.1,dinner
+"""Бананка-запеканка""","""Banana casserole""",173.4,9.5,6.1,20.1,dinner
+Запеканка с печенью и грибами,Casserole with liver and mushrooms,112.0,8.6,4.8,8.8,dinner
+Рисовая запеканка с изюмом,Rice casserole with raisins,127.4,5.3,2.3,21.4,dinner
+Запеканка в хлебе,Casserole in bread,185.3,4.4,5.3,27.1,dinner
+Картофельная запеканка с фаршем,Potato casserole with minced meat,110.6,6.4,4.4,10.7,dinner
+"Овощной салат ""Свежий""","Vegetable salad ""Fresh""",152.5,10.6,1.9,23.3,dinner
+Запеканка с сардельками,Casserole with sausages,168.0,5.8,10.9,11.8,dinner
+"Окорок, запеченный с клюквой",Ham baked with cranberries,214.2,12.8,17.7,1.5,dinner
+"Пикша, запечeнная с овощами в рукаве",Haddock baked with vegetables in a sleeve,78.4,8.0,1.0,9.3,dinner
+Тыквенная запеканка с сосисками,Pumpkin casserole with sausages,81.2,4.4,4.2,7.3,dinner
+Запеканка из брюссельской капусты с грибами,Brussels sprouts casserole with mushrooms,170.0,6.2,14.7,3.7,dinner
+Картофельная запеканка с лечо и грибами,Potato casserole with lecho and mushrooms,71.2,2.2,1.3,12.9,dinner
+"Салат ""Полезный""","Salad ""Healthy""",65.1,5.5,1.1,8.2,snack
+"Рыба с овощами, приготовленная на пару",Steamed fish with vegetables,74.6,13.1,1.5,2.5,snack
+"Салат ""Полезное трио""","Salad ""Healthy trio""",94.3,1.8,7.1,5.7,snack
+"Полезная ""Фанта""","Useful ""Fanta""",116.8,0.9,0.1,27.0,snack
+Диетические шампиньоны,Diet champignons,67.1,6.3,3.6,3.1,snack
+Блины диетические,Diet pancakes,152.2,5.0,5.2,21.2,snack
+Фитнес-десерт с ананасами,Fitness dessert with pineapples,74.8,1.8,2.2,11.1,snack
+"""Здоровый"" фитнес-перекус","""Healthy"" fitness snack",77.1,10.8,1.1,5.8,snack
+"Салат ""Красочный и полезный""","Salad ""Colorful and healthy""",191.8,6.0,2.7,34.2,snack
+Низкокалорийный картофельный салат,Low calorie potato salad,122.9,4.8,5.6,13.0,snack
+"Кальмары ""Кремлeвские диетические!""","Squids ""Kremlin dietary!""",94.8,16.4,2.1,2.6,snack
+Диетический суп-пюре,Diet puree soup,69.2,3.3,2.1,9.3,snack
+"Шашлык ""Полезный"" от папы",“Healthy” shish kebab from dad,162.1,17.8,9.0,2.6,snack
+Полтавские вареники с вишней на пару,Poltava dumplings with steamed cherries,314.1,3.4,32.0,2.8,snack
+Картошечка полезная,Potatoes are healthy,118.0,2.0,3.8,18.8,snack
+"Сырники ""Диетические""","Cheesecakes ""Dietary""",115.5,17.4,2.9,5.2,snack
+"Диетический салат ""Карусель""","Diet salad ""Carousel""",32.2,1.6,0.2,6.3,snack
+Диетический салат,Diet salad,71.9,7.8,0.8,8.8,snack
+"Полезный салат ""Щетка""","Healthy salad ""Brush""",75.7,1.1,2.4,12.3,snack
+Курица диетическая,Dietary chicken,36.1,1.5,0.4,6.6,snack
+Крем сливочный с ягодами и фруктами,Cream with berries and fruits,342.9,2.2,20.4,37.6,snack
+"Фруктовый десерт ""Кладезь витаминов""","Fruit dessert ""Storehouse of vitamins""",53.8,0.7,0.2,12.7,snack
+Фруктовый  йогурт,Fruit yogurt,346.5,0.3,0.0,86.7,snack
+Запечeнные бананы с творогом,Baked bananas with cottage cheese,107.1,3.2,0.4,23.7,snack
+"Десерт ""Фруктовая фантазия""","Dessert ""Fruit Fantasy""",126.2,1.3,0.7,26.5,snack
+Фруктовый салатик,Fruit salad,37.6,0.6,0.3,8.4,snack
+"Йогуртное суфле ""Поцелуй бабочки""","Yogurt soufflé ""Butterfly Kiss""",181.8,4.7,4.2,31.3,snack
+Свекольный салат с сухофруктами,Beetroot salad with dried fruits,242.1,2.8,7.2,43.3,snack
+Булочки с творогом,Buns with cottage cheese,296.5,8.0,8.4,47.6,snack
+Хлебцы с творогом и рыбой,Crispbread with cottage cheese and fish,117.4,12.5,6.3,2.7,snack
+Хлеб бездрожжевой на кефире,Yeast-free bread with kefir,307.3,5.9,11.0,46.2,snack
+"Песочно-фруктовое пирожное с кремом  ""Зефир""",Sandy fruit cake with marshmallow cream,292.0,4.7,8.3,49.3,snack
+Пирожки на кефире с луком и яйцом,Kefir pies with onion and egg,281.1,8.1,13.2,32.7,snack
+Фаршированные сухофрукты,Stuffed dried fruits,223.8,2.9,7.4,42.0,snack
+Фруктовый салат,Fruit salad,62.3,1.2,0.3,14.1,snack
+"Перец, фаршированный творогом",Pepper stuffed with cottage cheese,86.2,12.4,1.7,5.2,snack
+Кролик в фруктово-овощном соусе,Rabbit in fruit and vegetable sauce,109.3,1.1,8.3,7.6,snack
+Салат капустный с фруктами,Cabbage salad with fruits,90.7,1.1,4.9,10.6,snack
+Блинчики с творогом и клубникой,Pancakes with cottage cheese and strawberries,162.0,6.9,2.9,27.0,snack
+Куриные окорочка фаршированные,Stuffed chicken legs,184.0,21.3,11.0,0.1,dinner
+"Салат ""Со всех сторон полезный""","Salad ""Healthy on all sides""",62.6,0.8,4.2,5.3,snack
+Двойные кольца с творогом,Double rings with cottage cheese,268.1,7.1,6.6,44.6,snack
+"Утка с фруктами, лакированная медом","Duck with fruit, lacquered with honey",263.3,11.0,23.2,3.2,snack
+Блинчики с творогом и изюмом,Pancakes with cottage cheese and raisins,135.3,14.8,2.2,14.7,snack
+Пирожное с сухофруктами,Dried fruit cake,419.5,6.6,26.1,40.1,snack
+Заварные блины на кефире,Custard pancakes with kefir,154.9,5.3,5.8,20.3,snack
+Польпетты из творога,Cottage cheese polpettes,143.7,11.5,3.3,17.7,snack
+Фруктовая разгрузка,Fruit unloading,49.4,0.8,0.5,11.1,snack
+Мясные батончики,Meat bars,101.0,16.7,3.0,1.8,snack
+Манник с ягодами,Manna with berries,307.2,4.4,13.6,41.5,snack
+Оладьи из кефира,Kefir pancakes,81.1,5.9,4.2,4.3,snack
+Колечки с творогом,Rings with cottage cheese,233.6,9.5,9.2,28.5,snack
+"Фруктовый салат ""Для невесты""","Fruit salad ""For the bride""",262.1,3.6,11.6,36.1,snack
+"Шоколадное ""полено"" с фруктами и кремом из маскарпоне",Chocolate log with fruit and mascarpone cream,347.4,7.1,21.7,30.7,snack
+Вареники с творогом,Dumplings with cottage cheese,108.3,17.3,3.0,3.0,snack
+Булочки фруктовые,Fruit buns,251.8,6.7,5.7,43.9,snack
+Омлет с сыром и зеленью,Omelet with cheese and herbs,170.3,12.0,12.6,1.5,breakfast
+Гречка с курицей и грибами,Buckwheat with chicken and mushrooms,117.0,12.2,3.4,8.7,dinner
+Индейка с гречкой,Turkey with buckwheat,110.0,9.3,2.3,10.8,dinner
+Свинина с гречкой,Pork with buckwheat,164.8,12.7,7.3,11.3,dinner
+Куриная грудка с макаронами,Chicken breast with pasta,154.5,17.1,3.3,13.0,lunch
+Рыба с рисом и овощами,Fish with rice and vegetables,109.9,8.3,2.5,12.9,lunch
+Котлеты с картофельным пюре,Cutlets with mashed potatoes,138.9,7.9,7.3,10.1,dinner
+Куриное филе с овощами,Chicken fillet with vegetables,101.8,13.9,3.5,3.6,dinner
+Омлет с ветчиной и сыром,Omelet with ham and cheese,155.5,14.7,9.8,1.5,breakfast
+Творог с ягодами,Cottage cheese with berries,98.8,10.2,3.0,8.0,snack
+Йогурт с орехами,Yogurt with nuts,137.7,5.8,9.4,8.8,snack
+Яблоко с корицей,Apple with cinnamon,53.3,0.3,0.2,14.4,snack
+Банан с орехами,Banana with nuts,162.0,3.8,8.1,21.0,snack
+Йогурт с ягодами,Yogurt with berries,54.8,3.0,2.0,6.7,snack
+Орехи с курагой,Nuts with dried apricots,379.1,9.8,21.4,42.6,snack
+Морковь и огурец,Carrot and cucumber,28.0,0.8,0.1,6.6,snack
+Творог с грушей,Cottage cheese with pear,92.6,9.6,2.8,7.7,snack
+Ягоды с медово-молочной пенкой,Berries with honey and milk foam,52.9,1.2,0.4,12.0,snack
+"Десертный салат ""3 фрукта""","Dessert salad ""3 fruits""",67.7,0.8,0.3,15.7,snack
+Террин шоколадно-фруктовый,Chocolate fruit terrine,467.9,5.7,38.0,25.9,snack
+Сырники фаршированные,Stuffed cheesecakes,169.3,14.1,4.0,19.8,breakfast
+Плов с курицей,Pilaf with chicken,223.4,14.3,8.1,22.4,dinner
+Сырники в духовке,Cheesecakes in the oven,180.8,13.9,3.0,24.8,breakfast
+Вареники с картофелем с печенью,Dumplings with potatoes and liver,66.9,1.7,0.0,15.4,dinner
+Супер омлет,Super omelette,178.5,12.0,8.5,12.9,breakfast
+Мусс из ягод и мягкого сыра,Mousse of berries and soft cheese,184.3,4.5,17.3,2.3,snack
+Рогалики из творожного теста с джемом,Bagels made from curd dough with jam,307.0,7.4,12.9,40.6,breakfast
+Картофельная запеканка с грибами и помидорами,Potato casserole with mushrooms and tomatoes,101.2,2.8,5.6,9.8,breakfast
+Соус  к плову,Sauce for pilaf,71.2,1.9,4.0,7.0,dinner
+Творожно-сырные шарики,Curd cheese balls,108.0,15.8,2.4,6.0,breakfast
+"Бутерброды ""Кораблики с икрой""","Sandwiches ""Boats with caviar""",133.2,9.4,7.7,2.9,breakfast
+Жареный лосось в яйце,Fried salmon in egg,130.7,15.5,6.7,2.3,dinner
+"Бутерброды ""Коралловый остров""","Sandwiches ""Coral Island""",107.9,6.4,3.9,12.0,breakfast
+Треска по-королевски,Royal cod,89.9,12.2,3.5,2.5,dinner
+Фруктовый салат с ликером,Fruit salad with liqueur,74.3,0.9,1.1,14.3,snack
+Картофельная каша по-одесски,Odessa style potato porridge,143.1,1.8,8.2,15.7,breakfast
+"Рассольник в горшочке с козьим сыром ""Feta""","Pickle in a pot with goat cheese ""Feta""",150.4,8.1,3.8,21.2,lunch
+Диетический завтрак,Diet breakfast,113.8,8.5,2.5,14.2,snack
+Творожно-йогуртовый десерт с клубникой,Curd and yoghurt dessert with strawberries,87.1,9.9,1.3,9.5,snack
+"Овощная ""шуба""","Vegetable ""coat""",235.6,10.2,18.9,5.8,lunch
+Борщ в духовке,Borscht in the oven,99.7,1.9,3.2,16.1,lunch
+Солянка простая домашняя,Simple homemade solyanka,52.9,1.7,4.4,2.0,lunch
+Винегрет с фасолью и гранатом,Vinaigrette with beans and pomegranate,144.8,9.6,0.7,25.3,lunch
+"Винегрет ""1001-ый""","Vinaigrette ""1001st""",125.5,8.2,0.7,22.0,lunch
+Легкие щи из шпината,Light spinach cabbage soup,61.5,6.5,2.1,4.1,lunch
+Изумрудные щи из крапивы,Emerald cabbage soup from nettles,89.6,2.0,1.2,17.8,lunch
+"Салат ""Фальшивое ""Оливье""""","Salad ""Fake Olivier""",200.1,12.9,8.5,17.7,lunch
+Борщ зеленый,Green borscht,123.8,15.3,5.9,2.4,lunch
+"Витаминный борщ ""Зеленый""","Vitamin borscht ""Green""",44.8,1.0,0.4,4.8,lunch
+Фруктово-витаминный салат,Fruit and vitamin salad,94.0,2.5,1.2,18.1,snack
+Сырники с яблоками,Cheesecakes with apples,144.9,10.3,2.2,20.9,breakfast
+Солянка,Solyanka,291.2,3.5,28.8,3.1,lunch
+Холодный норвежский борщ с селeдкой,Cold Norwegian borscht with herring,77.0,6.8,2.9,5.9,lunch
+Борщ,Borscht,100.5,1.9,4.7,13.1,lunch
+Самый простой и легкий куриный суп,The simplest and easiest chicken soup,125.2,12.3,6.0,5.7,lunch
+Крем-суп из креветок,Creamy shrimp soup,202.0,10.1,16.9,2.5,lunch
+Суп из семги на сливках,Salmon soup with cream,208.6,19.3,13.9,1.6,lunch
+"Сочная рыба, запеченная с овощами",Juicy fish baked with vegetables,87.4,14.7,2.6,1.5,dinner
+"Салат ""Оливье с грибами""","Salad ""Olivier with mushrooms""",60.4,3.3,1.8,7.5,lunch
+Фаршированные сушки в омлете,Stuffed sushi in an omelet,165.3,15.3,3.8,16.4,breakfast
+Сытный омлет,Hearty omelette,99.7,7.1,3.0,10.7,breakfast
+"Салат ""Оливье по-нашему""","Salad ""Olivier our way""",117.1,3.0,7.3,9.7,lunch
+Мексиканский суп с лапшой,Mexican noodle soup,86.9,1.8,4.2,10.7,lunch
+Макароны с шампиньонами,Pasta with champignons,105.6,4.3,8.3,5.1,dinner
+Суп из клубники,Strawberry soup,151.2,0.9,8.2,19.1,lunch
+"Суп с горохом, беконом и сухариками","Soup with peas, bacon and croutons",229.5,11.4,16.0,10.2,lunch
+Супер  быстрый  салат холостяка,Super quick bachelor's salad,280.5,12.0,8.5,39.0,lunch
+Быстро-суп,Quick soup,62.1,7.7,2.9,1.1,lunch
+"Салат ""Мужской каприз""","Salad ""Men's whim""",166.7,14.5,10.9,2.5,lunch
+Салат с морепродуктами,Seafood salad,103.1,7.4,5.8,4.7,lunch
+Мясной салат,Meat salad,109.2,8.0,7.0,3.8,lunch
+"Праздничный салат ""Пчелки""","Festive salad ""Bees""",112.0,7.4,7.8,3.0,lunch
+"Слоеный салат с курицей ""Зебракур""","Layered salad with chicken ""Zebracourt""",90.7,14.7,2.7,2.0,lunch
+Салат с ветчиной,Ham salad,107.4,8.9,7.0,2.8,lunch
+Гречка по-купечески,Buckwheat merchant style,268.8,9.4,12.1,32.6,dinner
+Рубленные куриные котлетки,Chopped chicken cutlets,100.5,20.1,1.0,1.4,dinner
+Куриная котлета,Chicken cutlet,123.5,14.4,4.9,3.9,dinner
+Картофельные котлетки,Potato cutlets,157.0,12.7,10.9,0.7,dinner
+"Салат ""Красно-рыбное оливье""","Salad ""Red Fish Olivier""",135.8,6.2,8.9,7.4,lunch
+Свиная отбивная,Pork chop,164.4,9.8,12.3,4.5,dinner
+Бутербродики,Sandwiches,232.9,8.9,18.6,7.5,breakfast
+Крабовые котлеты,Crab cakes,147.2,11.9,5.4,12.7,dinner
+Котлетки из сосисок с яйцом,Sausage cutlets with egg,175.6,8.9,12.4,6.6,dinner
+Куриные крылышки в соусе,Chicken wings in sauce,180.4,17.3,11.8,0.0,dinner
+Рулет с фруктами,Fruit roll,327.2,7.9,15.4,39.0,snack
+"Котлеты ""Летние""","Cutlets ""Summer""",82.5,10.7,1.5,6.4,dinner
+Рубленые куриные котлеты,Chopped chicken cutlets,114.6,22.7,2.4,0.4,dinner
+Куриный плов в горшочках,Chicken pilaf in pots,161.4,14.8,7.3,9.4,dinner
+Поджарка из индейки с овощами,Roast turkey with vegetables,94.6,10.6,3.1,5.7,dinner
+Овощное рагу,Vegetable stew,93.5,2.7,0.8,18.7,dinner
+Свинина с клюквой,Pork with cranberries,217.7,13.4,17.9,1.5,dinner
+Куриные ножки в сметанном соусе,Chicken legs in sour cream sauce,206.0,2.8,20.0,3.2,dinner
+"Говядина, запеченная в молочном соусе с картофелем",Beef baked in milk sauce with potatoes,101.2,8.2,3.4,9.6,dinner
+Жареная рыба в аэрогриле,Fried fish in an air fryer,88.6,17.3,2.0,0.3,dinner
+Куриные сердечки в кляре,Chicken hearts in batter,164.8,14.0,9.6,5.3,dinner
+Рыба в кляре,Fish in batter,175.5,11.5,11.5,6.6,dinner
+Рыба запеченная,Baked fish,91.0,15.2,3.5,0.0,dinner
+"Десерт ""Ягоды в снегу""","Dessert ""Berry in the Snow""",127.9,1.6,1.6,26.9,snack
+Куриные крылышки на костре,Chicken wings on the fire,107.2,15.8,3.4,3.4,dinner
+Куриные крылышки в горчице с хреном,Chicken wings in mustard with horseradish,184.1,18.7,11.9,0.3,dinner
+Голубцы с картофелем,Stuffed cabbage rolls with potatoes,70.8,2.5,2.2,10.3,dinner
+"Куриные крылья ""Чернушки""","Chicken wings ""Chernushki""",199.1,18.2,12.6,3.4,dinner
+Куриная запеканка с яблоками,Chicken casserole with apples,120.5,13.4,5.2,4.2,dinner
+Запеченные оливки,Baked olives,233.7,4.1,16.8,18.7,dinner
+Диетические котлеты с добавлением гречки,Diet cutlets with buckwheat,257.2,13.9,11.0,27.0,snack
+Омлет с лавашом,Omelet with pita bread,187.0,10.6,6.7,21.9,breakfast
+Рогалики творожные,Curd bagels,314.1,7.0,10.2,49.1,breakfast
+Гуляш с овощным рагу,Goulash with vegetable stew,108.9,5.7,7.5,5.0,dinner
+Рыба на подушке в фольге,Fish on a pillow in foil,62.5,1.1,4.2,5.7,dinner
+"Свинина ""Молния""","Pork ""Lightning""",202.9,11.2,14.6,7.3,dinner
+"Форель, запеченная в фольге ""Золотая рыбка""",Trout baked in Goldfish foil,97.0,19.2,2.1,0.0,dinner
+"Омлет ""Детский""","Omelette ""Children's""",167.0,10.0,9.0,11.2,breakfast
+Омлет с лавашом и сулугуни,Omelette with lavash and suluguni,180.0,9.8,7.2,19.8,breakfast
+Куриные оладьи,Chicken pancakes,342.2,11.6,28.6,8.2,breakfast
+Котлеты с сюрпризом,Cutlets with a surprise,166.2,5.2,10.0,13.2,dinner
+"Куриный салат ""Оригинальный""","Chicken salad ""Original""",160.4,4.1,10.0,13.6,dinner
+Свиные котлеты в сырной панировке,Pork cutlets in cheese breading,210.9,11.4,15.3,7.1,dinner
+Рогалики из творога,Cottage cheese bagels,401.5,6.5,23.0,42.2,snack
+Свиные отбивные котлеты с картофелем,Pork chops with potatoes,147.1,2.3,8.9,14.7,dinner
+Куриный салатик с грецкими орешками,Chicken salad with walnuts,221.8,14.7,13.3,10.5,dinner
+"Куриные отбивные ""Экспромт""","Chicken chops ""Impromptu""",119.7,12.4,6.3,3.8,dinner
+Омлетик от Любимого,Omelette from Beloved,133.9,8.8,6.6,9.5,breakfast
+"Гуляш ""Венгерский"" по-домашнему","Homemade goulash ""Hungarian""",90.8,6.1,3.4,9.2,dinner
+"Фаршированные блинчики ""Хача""","Stuffed pancakes ""Khacha""",230.5,7.6,10.3,24.6,breakfast
+Запеканка из макарон и куриных сердечек,Pasta and chicken casserole,149.2,9.3,7.4,11.2,dinner
+Оладьи на кефире,Kefir pancakes,116.3,5.6,0.4,22.4,breakfast
+Горячий бутерброд,Hot sandwich,126.1,7.8,1.4,20.2,breakfast
+Легкий фасолевый суп,Light bean soup,116.6,3.6,7.0,10.5,lunch
+Отбивные с шампиньонами,Chops with champignons,70.2,3.4,5.3,3.1,dinner
+Незаслуженно забытые каши,Undeservedly forgotten cereals,91.3,3.0,0.1,17.5,breakfast
+Блины с яйцом,Pancakes with egg,181.7,7.0,3.0,32.0,breakfast
+Овсяные котлеты,Oatmeal cutlets,253.0,10.5,5.8,42.5,breakfast
+Курица с сухофруктами,Chicken with dried fruits,116.8,15.3,4.1,4.7,snack
+Омлет с овощами,Omelette with vegetables,86.8,5.6,5.8,3.0,breakfast
+Гречка с яйцом и маслом,Buckwheat with egg and butter,128.7,5.8,4.3,16.3,breakfast
+Сырники,Syrniki,170.9,14.7,6.8,12.3,breakfast
+Творожная запеканка,Curd casserole,158.5,13.7,6.7,10.8,breakfast
+Куриная грудка с гречкой,Chicken breast with buckwheat,133.8,15.1,3.0,10.8,dinner
+Блины,Pancakes,131.1,4.7,3.2,21.1,breakfast
+Тыквенные оладьи,Pumpkin pancakes,40.1,3.5,0.2,6.4,breakfast
+"Котлеты  ""Монастырские""","Cutlets ""Monastic""",144.8,5.0,3.7,22.4,dinner
+Зеленый борщ,Green borscht,54.7,6.4,1.9,2.9,lunch
+Куриные отбивные с гречкой,Chicken chops with buckwheat,160.6,15.9,4.5,13.1,dinner
+Куриные котлеты с гречкой,Chicken cutlets with buckwheat,127.2,9.8,4.4,11.9,dinner
+Блинчики,Pancakes,178.5,6.2,5.2,27.0,breakfast
+Каша  от будущего  императора,Porridge from the future emperor,62.0,1.5,1.9,9.9,breakfast
+Пицца с куриным филе,Pizza with chicken fillet,134.4,13.8,4.4,12.4,dinner
+Овсяные оладьи,Oat pancakes,120.3,4.9,2.6,20.7,breakfast
+Щи,Cabbage soup,70.2,5.0,2.8,6.2,lunch
+Окрошка,Okroshka,92.0,7.5,4.1,6.1,lunch
+Курица с рисом и овощами,Chicken with rice and vegetables,139.3,13.4,3.3,12.9,lunch
+Фаршированные куриные ножки,Stuffed chicken legs,206.9,15.3,14.7,3.4,dinner
+Зеленый крем-борщ с яйцами-пашот,Green cream borscht with poached eggs,51.4,6.5,1.7,2.5,lunch
+Щи кислые с тушенкой,Sour cabbage soup with stewed meat,38.7,2.1,1.9,3.4,lunch
+Курица с картофелем,Chicken with potatoes,125.8,12.8,3.1,11.2,dinner
+Яичница с обжаренными овощами и колбасой,Scrambled eggs with fried vegetables and sausage,203.1,7.1,18.1,1.7,breakfast
+Капустные голубцы,Cabbage rolls,101.1,5.3,4.9,9.2,dinner
+"Солянка с колбасками-гриль ""Благодать""","Solyanka with grilled sausages ""Grace""",126.6,5.0,6.3,13.2,lunch
+Суп из консервов,Canned soup,129.6,7.1,6.7,10.4,lunch
+"Запеканка ""Курица под шубой""","Casserole ""Chicken under a fur coat""",79.1,8.7,1.2,8.2,breakfast
+Запеканка с куриной печенью,Chicken liver casserole,123.2,6.0,5.9,11.6,breakfast
+Суп с ньокками,Gnocchi soup,152.9,7.2,1.9,27.1,lunch
+Котлетки куриные в пароварке,Chicken cutlets in a steamer,193.9,19.8,11.7,2.1,dinner
+Вкуснейший супс грибами и сыром,Delicious mushroom and cheese soup,121.4,12.1,4.5,8.3,lunch
+Грибной суп,Mushroom soup,70.5,2.6,0.9,13.2,lunch
+Холодный суп,Cold soup,33.8,2.7,0.2,5.2,lunch
+Отбивные из свинины,Pork chops,257.0,16.0,21.7,0.0,dinner
+"Суп-лапша ""Домашняя""",Homemade noodle soup,110.9,15.8,3.6,3.7,lunch
+Уральские пельмени,Ural dumplings,234.7,12.4,9.6,23.8,dinner
+Омлет с курицей и овощами,Omelet with chicken and vegetables,114.7,14.0,5.4,1.9,lunch
+Салат свекольный с огурцами,Beetroot salad with cucumbers,58.7,1.4,2.8,6.9,lunch
+Аппетитная красная рыба,Appetizing red fish,55.8,7.3,1.6,3.6,dinner
+"Салат ""Мимоза""","Salad ""Mimosa""",446.9,4.8,46.0,2.5,lunch
+Салат овощной с грецкими орехами,Vegetable salad with walnuts,102.8,2.0,4.0,15.3,dinner
+Запеканка мясная,Meat casserole,119.1,2.3,4.4,10.0,dinner
+"Котлеты  ""Нежная роскошь""","Cutlets ""Tender luxury""",181.7,7.1,2.7,33.2,dinner
+Манные зразы с маком,Semolina zrazy with poppy seeds,217.3,5.9,10.4,25.0,dinner
+Творог с бананом,Cottage cheese with banana,115.7,10.2,3.0,13.0,snack
+Запеканка с креветками,Shrimp casserole,181.7,21.3,10.7,0.3,dinner
+Яйца с овощами,Eggs with vegetables,70.2,4.8,4.5,2.7,snack
+"Горячий салат ""Рига""","Hot salad ""Riga""",121.1,5.2,9.1,4.2,lunch
+"Конфеты ""Шоколадные ежики""","Candies ""Chocolate hedgehogs""",413.8,3.3,19.0,59.0,dinner
+Жаркое с куриной печенью,Roast chicken liver,103.0,4.9,2.8,14.5,dinner
+Мясная плетенка из говядины,Beef braided meat,166.8,20.5,9.1,0.0,dinner
+Куриные торбы,Chicken bags,104.6,6.7,5.8,6.1,dinner
+Гречка с кефиром,Buckwheat with kefir,70.6,3.4,1.0,11.3,snack
+"Котлетки ""Глазенки""","Cutlets ""Eyes""",263.7,2.5,20.3,0.1,dinner
+Котлеты по старинному рецепту,Cutlets according to an old recipe,159.6,13.7,8.3,7.5,dinner
+Свинина в апельсинах,Pork in oranges,175.0,10.4,13.8,2.9,dinner
+"Куриный салат ""Поляна""","Chicken salad ""Polyana""",226.2,6.2,15.0,17.3,dinner
+Свинина в пиве,Pork in beer,184.6,10.4,13.8,3.2,dinner
+Салат с макаронами,Pasta salad,87.1,3.4,2.1,13.6,dinner
+Вареники с картофелем,Dumplings with potatoes,181.5,2.3,14.1,12.2,dinner
+Азербайджанский плов,Azerbaijani pilaf,278.0,7.5,2.6,56.1,dinner
+Запеканка из опяток,Honey mushroom casserole,165.4,10.7,9.8,8.8,dinner
+"Запеченные фрукты ""Осенняя песня""","Baked fruit ""Autumn song""",70.9,0.4,2.4,11.4,dinner
+Тушеный картофель с брокколи,Stewed potatoes with broccoli,101.8,1.8,1.3,12.8,dinner
+Макаронная запеканка,Pasta casserole,98.1,2.8,2.7,7.4,dinner
+Рагу с куриными пупками,Stew with chicken navels,120.9,7.3,5.9,9.8,dinner
+Фальшивый плов,Fake pilaf,82.9,2.4,0.7,16.9,dinner
+Гречка с подливой,Buckwheat with gravy,234.0,8.7,3.8,44.3,dinner
+Рыба по-сибирски,Siberian fish,127.8,8.7,6.1,9.6,dinner
+Тыквенный плов,Pumpkin pilaf,91.2,6.3,3.8,9.7,dinner
+Горбуша в рукаве для запекания,Pink salmon in a baking sleeve,59.1,7.7,2.3,2.0,dinner
+Макароны с креветками,Pasta with shrimp,129.7,9.1,1.2,20.3,dinner
+Запеканка из разноцветных макарон с салатными листьями и ветчиной,Casserole of colorful pasta with lettuce and ham,140.0,7.1,7.1,11.7,dinner
+Слоeнка из моркови и гречки,Carrot and buckwheat puff pastry,176.7,6.1,8.3,20.9,dinner
+Макароны с курицей на пару,Steamed chicken pasta,153.9,13.6,5.0,12.8,dinner
+Макаронная запеканка с тушенкой,Pasta casserole with stew,152.7,7.8,12.2,3.0,dinner
+Плов из морепродуктов,Seafood pilaf,121.2,9.1,1.6,17.3,dinner
+Нежная курица в кефире,Tender chicken in kefir,47.9,4.3,0.2,5.5,snack
+"Сливочный десерт ""Ягодка""","Creamy dessert ""Berry""",344.1,5.8,29.1,16.3,snack
+Лимонно-йогуртовый десерт,Lemon yogurt dessert,226.4,4.7,5.5,40.2,snack
+Ленивые отбивные,Lazy chops,283.7,7.3,14.5,31.3,dinner
+"Куриное филе, фаршированное персиком",Chicken fillet stuffed with peach,107.9,16.5,3.7,2.6,dinner
+Блинчики с начинкой из тягучего сыра,Pancakes stuffed with gooey cheese,173.1,12.4,7.9,12.9,breakfast
+Плов,Pilaf,268.5,11.4,11.3,30.6,dinner
+Суп-рассольник «Особый»,Pickle soup “Special”,112.2,2.0,4.5,16.0,lunch
+Шурпа,Shurpa,63.2,1.6,2.0,10.1,lunch
+Диетический рыбный суп по-японски,Japanese diet fish soup,78.3,13.6,1.7,2.1,snack
+Овощи по-домашнему,Homemade vegetables,72.5,13.0,0.9,2.5,dinner
+Куриное рагу с грибами в слоeном тесте,Chicken stew with mushrooms in puff pastry,202.6,9.9,12.4,13.1,dinner
+Говядина с картофелем,Beef with potatoes,153.8,10.3,7.1,11.7,dinner

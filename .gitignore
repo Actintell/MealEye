@@ -1,0 +1,29 @@
+# --- Секреты: НИКОГДА не коммитить ---
+.streamlit/secrets.toml
+*.secrets.toml
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Данные и модели (слишком большие для Git) ---
+data/raw/
+data/food101/
+data/*.pth
+data/*.pt
+*.zip
+
+# --- Прочее ---
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Модель и производные файлы ---
+models/
+data/catalog_embeddings.npz
+

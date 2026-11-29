@@ -1,0 +1,6 @@
+streamlit>=1.62
+st-supabase-connection>=2.2
+supabase>=2.22
+pandas>=2.0
+numpy>=1.26
+extra-streamlit-components>=0.1.81

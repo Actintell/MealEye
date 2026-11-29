@@ -1,0 +1,1284 @@
+raw_en,normalized_en,canonical_id,count
+salt,salt,salt,341
+garlic,garlic,garlic,192
+water,water,water,142
+olive oil,olive oil,olive_oil,142
+pepper,pepper,black_pepper,127
+black pepper,black pepper,black_pepper,122
+butter,butter,butter,113
+eggs,egg,egg,107
+sugar,sugar,sugar,100
+onion,onion,onion,99
+kosher salt,salt,salt,80
+all-purpose flour,flour,flour,73
+milk,milk,milk,70
+unsalted butter,butter,butter,66
+lemon juice,lemon juice,lemon_juice,64
+baking powder,baking powder,baking_powder,59
+parsley,parsley,parsley,56
+vanilla extract,vanilla extract,vanilla,54
+honey,honey,honey,49
+baking soda,baking soda,baking_soda,46
+flour,flour,flour,46
+vegetable oil,vegetable oil,vegetable_oil,46
+egg,egg,egg,44
+sea salt,salt,salt,43
+bacon,bacon,bacon,41
+extra-virgin olive oil,olive oil,olive_oil,41
+cilantro,cilantro,cilantro,41
+maple syrup,maple syrup,maple_syrup,40
+lemon,lemon,lemon,40
+cinnamon,cinnamon,cinnamon,38
+cumin,cumin,cumin,35
+garlic powder,garlic powder,garlic_powder,34
+spinach,spinach,spinach,33
+potatoes,potatoe,potato,33
+heavy cream,heavy cream,cream,33
+brown sugar,brown sugar,brown_sugar,32
+green onions,green onion,green_onion,30
+coconut oil,coconut oil,coconut_oil,30
+red onion,red onion,red_onion,30
+yeast,yeast,yeast,29
+parmesan cheese,parmesan cheese,parmesan,29
+sour cream,sour cream,sour_cream,29
+canola oil,canola oil,vegetable_oil,28
+oil,oil,oil,28
+granulated sugar,granulated sugar,sugar,27
+extra virgin olive oil,olive oil,olive_oil,27
+soy sauce,soy sauce,soy_sauce,27
+chili powder,chili powder,chili_powder,27
+cheddar cheese,cheddar cheese,cheddar,26
+celery,celery,celery,26
+fresh basil,basil,basil,25
+vanilla,vanilla,vanilla,24
+zucchini,zucchini,zucchini,24
+whole milk,milk,milk,23
+cream cheese,cream cheese,cream_cheese,23
+tomatoes,tomatoe,tomato,22
+mushrooms,mushroom,mushroom,22
+yellow onion,yellow onion,onion,22
+ground cinnamon,ground cinnamon,ground_cinnamon,21
+walnuts,walnut,walnut,20
+whole wheat flour,wheat flour,wheat_flour,20
+mayonnaise,mayonnaise,mayonnaise,19
+almonds,almond,almond,18
+raisins,raisin,raisin,18
+red pepper flakes,red pepper flake,red_pepper_flakes,18
+cheese,cheese,cheese,18
+lime,lime,lime,18
+red bell pepper,red bell pepper,bell_pepper,18
+tomato,tomato,tomato,18
+paprika,paprika,paprika,18
+chicken broth,chicken broth,chicken_broth,18
+lime juice,lime juice,lime_juice,18
+avocado,avocado,avocado,17
+banana,banana,banana,17
+mint,mint,mint,17
+buttermilk,buttermilk,buttermilk,16
+cayenne pepper,cayenne pepper,cayenne_pepper,16
+cocoa,cocoa,cocoa,16
+dijon mustard,dijon mustard,dijon_mustard,16
+parmesan,parmesan,parmesan,16
+ground beef,ground beef,ground_beef,16
+fresh rosemary,rosemary,rosemary,16
+fresh thyme,thyme,thyme,16
+ground nutmeg,ground nutmeg,ground_nutmeg,15
+coconut milk,coconut milk,coconut_milk,15
+nutmeg,nutmeg,nutmeg,15
+basil,basil,basil,15
+carrots,carrot,carrot,15
+lemon zest,lemon zest,lemon_zest,14
+green onion,green onion,green_onion,14
+kale,kale,kale,14
+shallots,shallot,shallot,14
+feta cheese,feta cheese,feta_cheese,14
+cornstarch,cornstarch,cornstarch,14
+carrot,carrot,carrot,14
+dried oregano,oregano,oregano,14
+vegetable broth,vegetable broth,vegetable_broth,14
+salmon,salmon,salmon,14
+bananas,banana,banana,13
+ice,ice,ice,13
+all purpose flour,flour,flour,13
+ground pepper,ground pepper,black_pepper,13
+oregano,oregano,oregano,13
+apple cider vinegar,apple cider vinegar,apple_cider_vinegar,13
+balsamic vinegar,balsamic vinegar,balsamic_vinegar,13
+dry white wine,dry white wine,dry_white_wine,13
+white sugar,white sugar,sugar,12
+green bell pepper,green bell pepper,bell_pepper,12
+mozzarella cheese,mozzarella cheese,mozzarella,12
+coriander,coriander,coriander,12
+cherry tomatoes,cherry tomatoe,cherry_tomatoe,12
+red wine vinegar,red wine vinegar,red_wine_vinegar,12
+brussels sprouts,brussels sprout,brussels_sprout,12
+blueberries,blueberrie,blueberrie,11
+pecans,pecan,pecan,11
+strawberries,strawberrie,strawberrie,11
+light brown sugar,light brown sugar,light_brown_sugar,11
+onions,onion,onion,11
+chia seeds,chia seed,chia_seed,11
+orange juice,orange juice,orange_juice,11
+egg yolks,egg yolk,egg_yolk,11
+almond milk,almond milk,almond_milk,11
+ginger,ginger,ginger,11
+seasoning,seasoning,seasoning,11
+cooking spray,cooking spray,cooking_spray,11
+powdered sugar,powdered sugar,powdered_sugar,11
+pasta,pasta,pasta,11
+chicken,chicken,chicken,11
+scallions,scallion,green_onion,11
+mint leaves,mint leave,mint_leave,11
+thyme,thyme,thyme,11
+cashews,cashew,cashew,10
+fresh ginger,ginger,ginger,10
+yogurt,yogurt,yogurt,10
+pineapple,pineapple,pineapple,10
+dates,date,date,10
+dried basil,basil,basil,10
+orange,orange,orange,10
+orange zest,orange zest,orange_zest,10
+egg whites,egg white,egg_white,10
+asparagus,asparagus,asparagus,10
+mustard,mustard,mustard,10
+chives,chive,chive,10
+dried thyme,thyme,thyme,10
+onion powder,onion powder,onion_powder,10
+butternut squash,butternut squash,butternut_squash,10
+rolled oats,rolled oat,rolled_oat,9
+dark brown sugar,dark brown sugar,dark_brown_sugar,9
+ground ginger,ground ginger,ground_ginger,9
+bread,bread,bread,9
+lettuce,lettuce,lettuce,9
+mango,mango,mango,9
+ham,ham,ham,9
+apple,apple,apple,9
+sweet potato,sweet potato,sweet_potato,9
+sesame oil,sesame oil,sesame_oil,9
+green pepper,green pepper,bell_pepper,9
+shallot,shallot,shallot,9
+cucumber,cucumber,cucumber,9
+chicken breasts,chicken breast,chicken_breast,9
+white wine,white wine,white_wine,9
+low-sodium chicken broth,low-sodium chicken broth,low_sodium_chicken_broth,9
+cauliflower,cauliflower,cauliflower,9
+limes,lime,lime,9
+bay leaf,bay leaf,bay_leaf,9
+arugula,arugula,arugula,8
+corn,corn,corn,8
+plain yogurt,yogurt,yogurt,8
+red pepper,red pepper,bell_pepper,8
+margarine,margarine,margarine,8
+bread flour,bread flour,bread_flour,8
+coconut,coconut,coconut,8
+fresh dill,dill,dill,8
+pistachios,pistachio,pistachio,8
+sesame seeds,sesame seed,sesame_seed,8
+can diced tomatoes,can tomatoe,can_tomatoe,8
+black beans,black bean,black_bean,8
+peanut butter,peanut butter,peanut_butter,7
+shredded coconut,coconut,coconut,7
+confectioners' sugar,confectioners sugar,confectioners_sugar,7
+salsa,salsa,salsa,7
+sage,sage,sage,7
+dry mustard,dry mustard,dry_mustard,7
+egg white,egg white,egg_white,7
+black olives,black olive,black_olive,7
+cayenne,cayenne,cayenne,7
+apples,apple,apple,7
+jalapeno,jalapeno,jalapeno,7
+white vinegar,white vinegar,white_vinegar,7
+turmeric,turmeric,turmeric,7
+green beans,green bean,green_bean,7
+plum tomatoes,plum tomatoe,plum_tomatoe,7
+peas,pea,pea,7
+heavy whipping cream,heavy whipping cream,heavy_whipping_cream,7
+curry powder,curry powder,curry_powder,7
+shrimp,shrimp,shrimp,7
+red wine,red wine,red_wine,7
+capers,caper,caper,7
+salad dressing,salad dressing,salad_dressing,7
+quinoa,quinoa,quinoa,6
+raspberries,raspberrie,raspberrie,6
+white wine vinegar,white wine vinegar,white_wine_vinegar,6
+caster sugar,caster sugar,caster_sugar,6
+leeks,leek,leek,6
+rice,rice,rice,6
+italian seasoning,italian seasoning,italian_seasoning,6
+peaches,peache,peache,6
+egg yolk,egg yolk,egg_yolk,6
+avocados,avocado,avocado,6
+russet potatoes,russet potatoe,russet_potatoe,6
+grape tomatoes,grape tomatoe,grape_tomatoe,6
+pine nuts,pine nut,pine_nut,6
+crushed red pepper,crushed red pepper,red_pepper_flakes,6
+tomato sauce,tomato sauce,tomato_sauce,6
+worcestershire sauce,worcestershire sauce,worcestershire_sauce,6
+cilantro leaves,cilantro leave,cilantro_leave,6
+bread crumbs,bread crumb,bread_crumb,6
+white pepper,white pepper,white_pepper,6
+breadcrumbs,breadcrumb,breadcrumb,6
+ketchup,ketchup,ketchup,6
+spaghetti,spaghetti,spaghetti,6
+vegetable stock,vegetable stock,vegetable_broth,6
+frozen peas,pea,pea,6
+bay leaves,bay leave,bay_leave,6
+whipping cream,whipping cream,whipping_cream,6
+allspice,allspice,allspice,5
+low-fat milk,low-fat milk,low_fat_milk,5
+ground allspice,ground allspice,ground_allspice,5
+pumpkin,pumpkin,pumpkin,5
+applesauce,applesauce,applesauce,5
+greek yogurt,greek yogurt,greek_yogurt,5
+dried cranberries,cranberrie,cranberrie,5
+grated nutmeg,nutmeg,nutmeg,5
+molasses,molasse,molasse,5
+soy milk,soy milk,soy_milk,5
+unsweetened cocoa powder,unsweetened cocoa powder,unsweetened_cocoa_powder,5
+plain greek yogurt,greek yogurt,greek_yogurt,5
+button mushrooms,button mushroom,button_mushroom,5
+sweet onion,sweet onion,sweet_onion,5
+bittersweet chocolate,bittersweet chocolate,bittersweet_chocolate,5
+ricotta cheese,ricotta cheese,ricotta_cheese,5
+almond,almond,almond,5
+tomato paste,tomato paste,tomato_paste,5
+jack cheese,jack cheese,jack_cheese,5
+firm tofu,firm tofu,firm_tofu,5
+cream,cream,cream,5
+diced tomatoes,tomatoe,tomatoe,5
+fish sauce,fish sauce,fish_sauce,5
+pork,pork,pork,5
+pomegranate,pomegranate,pomegranate,5
+pork tenderloin,pork tenderloin,pork_tenderloin,5
+beans,bean,bean,5
+lemons,lemon,lemon,5
+chicken stock,chicken stock,chicken_broth,5
+panko bread crumbs,panko bread crumb,panko_bread_crumb,5
+white onion,white onion,white_onion,5
+vinegar,vinegar,vinegar,5
+can chickpeas,can chickpea,can_chickpea,5
+fresh sage,sage,sage,5
+white rice,white rice,white_rice,5
+red cabbage,red cabbage,red_cabbage,5
+cider vinegar,cider vinegar,cider_vinegar,5
+mozzarella,mozzarella,mozzarella,5
+sweet potatoes,sweet potatoe,sweet_potatoe,5
+gelatin,gelatin,gelatin,5
+chocolate,chocolate,chocolate,5
+whipped topping,whipped topping,whipped_topping,5
+marshmallows,marshmallow,marshmallow,5
+granny smith apples,granny smith apple,granny_smith_apple,4
+pumpkin seeds,pumpkin seed,pumpkin_seed,4
+pecan,pecan,pecan,4
+pumpkin puree,pumpkin puree,pumpkin_puree,4
+apple juice,apple juice,apple_juice,4
+almond flour,almond flour,almond_flour,4
+granny smith apple,granny smith apple,granny_smith_apple,4
+half and half,half and half,half_and_half,4
+swiss cheese,swiss cheese,swiss_cheese,4
+almond extract,almond extract,almond_extract,4
+cardamom,cardamom,cardamom,4
+oats,oat,oat,4
+goat cheese,goat cheese,goat_cheese,4
+cheddar,cheddar,cheddar,4
+cranberries,cranberrie,cranberrie,4
+fine sea salt,fine salt,fine_salt,4
+coconut flour,coconut flour,coconut_flour,4
+poppy seeds,poppy seed,poppy_seed,4
+gingerroot,gingerroot,gingerroot,4
+reduced-sodium soy sauce,reduced-sodium soy sauce,reduced_sodium_soy_sauce,4
+strawberry,strawberry,strawberry,4
+jalapeno pepper,jalapeno pepper,jalapeno_pepper,4
+nutritional yeast,nutritional yeast,nutritional_yeast,4
+rice flour,rice flour,rice_flour,4
+lentils,lentil,lentil,4
+green chillies,green chillie,green_chillie,4
+cooked chicken,chicken,chicken,4
+fennel,fennel,fennel,4
+smoked paprika,smoked paprika,smoked_paprika,4
+frozen corn,corn,corn,4
+linguine,linguine,linguine,4
+serrano pepper,serrano pepper,serrano_pepper,4
+vodka,vodka,vodka,4
+rosemary,rosemary,rosemary,4
+leek,leek,leek,4
+saffron,saffron,saffron,4
+sriracha,sriracha,sriracha,4
+broccoli,broccoli,broccoli,4
+herbes de provence,herbes de provence,herbes_de_provence,4
+pork loin,pork loin,pork_loin,4
+hot sauce,hot sauce,hot_sauce,4
+arborio rice,arborio rice,arborio_rice,4
+white bread,white bread,white_bread,4
+red peppers,red pepper,bell_pepper,4
+vinaigrette,vinaigrette,vinaigrette,4
+low sodium soy sauce,low sodium soy sauce,low_sodium_soy_sauce,4
+green chilies,green chilie,green_chilie,4
+wild rice,wild rice,wild_rice,4
+potato,potato,potato,4
+elbow macaroni,elbow macaroni,elbow_macaroni,4
+thyme sprigs,thyme sprig,thyme_sprig,4
+tequila,tequila,tequila,4
+orange liqueur,orange liqueur,orange_liqueur,4
+blue cheese,blue cheese,blue_cheese,4
+cream of mushroom soup,cream mushroom soup,cream_mushroom_soup,4
+crushed tomatoes,crushed tomatoe,crushed_tomatoe,4
+coriander seeds,coriander seed,coriander_seed,4
+sweetened condensed milk,sweetened condensed milk,sweetened_condensed_milk,4
+corn kernels,corn kernel,corn_kernel,4
+romaine lettuce,romaine lettuce,romaine_lettuce,4
+hazelnuts,hazelnut,hazelnut,4
+watermelon,watermelon,watermelon,4
+chicken breast,chicken breast,chicken_breast,4
+yukon gold potatoes,yukon gold potatoe,yukon_gold_potatoe,4
+masala,masala,masala,4
+semisweet chocolate chips,semisweet chocolate chip,semisweet_chocolate_chip,4
+stevia,stevia,stevia,4
+sunflower seeds,sunflower seed,sunflower_seed,3
+oatmeal,oatmeal,oatmeal,3
+ground cloves,ground clove,ground_clove,3
+blackberries,blackberrie,blackberrie,3
+cashew,cashew,cashew,3
+herb,herb,herb,3
+lemonade,lemonade,lemonade,3
+club soda,club soda,club_soda,3
+dark chocolate,dark chocolate,dark_chocolate,3
+cornmeal,cornmeal,cornmeal,3
+dried parsley,parsley,parsley,3
+flax seed,flax seed,flax_seed,3
+unsweetened almond milk,unsweetened almond milk,unsweetened_almond_milk,3
+unsweetened coconut,unsweetened coconut,unsweetened_coconut,3
+sweet italian sausage,sweet italian sausage,sweet_italian_sausage,3
+vanilla bean,vanilla bean,vanilla_bean,3
+maca powder,maca powder,maca_powder,3
+jelly,jelly,jelly,3
+feta,feta,feta,3
+cucumbers,cucumber,cucumber,3
+coarse salt,coarse salt,coarse_salt,3
+almond meal,almond meal,almond_meal,3
+oat,oat,oat,3
+tea,tea,tea,3
+agave,agave,agave,3
+chocolate chips,chocolate chip,chocolate_chip,3
+monterey jack,monterey jack,monterey_jack,3
+food coloring,food coloring,food_coloring,3
+almond butter,almond butter,almond_butter,3
+peanut oil,peanut oil,peanut_oil,3
+greek-style yogurt,greek-style yogurt,greek_style_yogurt,3
+french bread,french bread,french_bread,3
+flour tortillas,flour tortilla,flour_tortilla,3
+celery seed,celery seed,celery_seed,3
+kidney beans,kidney bean,kidney_bean,3
+yellow bell pepper,yellow bell pepper,bell_pepper,3
+spring onions,spring onion,green_onion,3
+sherry,sherry,sherry,3
+black peppercorns,black peppercorn,black_pepper,3
+salsa verde,salsa verde,salsa_verde,3
+corn tortillas,corn tortilla,corn_tortilla,3
+pasta sauce,pasta sauce,pasta_sauce,3
+sausage,sausage,sausage,3
+sherry vinegar,sherry vinegar,sherry_vinegar,3
+tarragon,tarragon,tarragon,3
+chicken tenders,chicken tender,chicken_tender,3
+kalamata olives,kalamata olive,kalamata_olive,3
+boneless skinless chicken breasts,chicken breast,chicken_breast,3
+broth,broth,broth,3
+canned tomato sauce,tomato sauce,tomato_sauce,3
+brandy,brandy,brandy,3
+apple cider,apple cider,apple_cider,3
+vegetable,vegetable,vegetable,3
+roma tomatoes,roma tomatoe,roma_tomatoe,3
+beef,beef,beef,3
+ground mustard,ground mustard,ground_mustard,3
+agave nectar,agave nectar,agave_nectar,3
+puff pastry,puff pastry,puff_pastry,3
+skinless chicken thighs,chicken thigh,chicken_thigh,3
+green cabbage,green cabbage,green_cabbage,3
+soup mix,soup mix,soup_mix,3
+rice vinegar,rice vinegar,rice_vinegar,3
+chilli flakes,chilli flake,chilli_flake,3
+barbecue sauce,barbecue sauce,barbecue_sauce,3
+walnut,walnut,walnut,3
+red grapes,red grape,red_grape,3
+dill,dill,dill,3
+lemongrass,lemongrass,lemongrass,3
+minced ginger,ginger,ginger,3
+sweet paprika,sweet paprika,sweet_paprika,3
+chorizo,chorizo,chorizo,3
+cloves,clove,clove,3
+dashi,dashi,dashi,3
+dark rum,dark rum,dark_rum,3
+vegetables,vegetable,vegetable,3
+radishes,radishe,radishe,3
+english cucumber,english cucumber,english_cucumber,3
+fresh coriander,coriander,coriander,3
+dried rosemary,rosemary,rosemary,3
+bulgur,bulgur,bulgur,3
+ginger root,ginger root,ginger_root,3
+cod,cod,cod,3
+sandwich buns,sandwich bun,sandwich_bun,3
+pinto beans,pinto bean,pinto_bean,3
+sweet corn,sweet corn,sweet_corn,3
+steak,steak,steak,3
+ricotta,ricotta,ricotta,3
+red kidney beans,red kidney bean,red_kidney_bean,3
+bell peppers,bell pepper,bell_pepper,3
+tomato juice,tomato juice,tomato_juice,3
+taco seasoning,taco seasoning,taco_seasoning,3
+cannellini beans,cannellini bean,cannellini_bean,3
+old bay seasoning,old bay seasoning,old_bay_seasoning,3
+prosciutto,prosciutto,prosciutto,3
+chili sauce,chili sauce,chili_sauce,3
+pitted black olives,pitted black olive,pitted_black_olive,3
+peanuts,peanut,peanut,3
+tahini,tahini,tahini,3
+walnut halves,walnut halve,walnut_halve,3
+liquid smoke,liquid smoke,liquid_smoke,3
+noodles,noodle,noodle,3
+cooking oil,cooking oil,cooking_oil,3
+heirloom tomatoes,heirloom tomatoe,heirloom_tomatoe,3
+ripe olives,ripe olive,ripe_olive,3
+simple syrup,simple syrup,simple_syrup,3
+rum,rum,rum,3
+frozen raspberries,raspberrie,raspberrie,3
+date,date,date,3
+semisweet chocolate,semisweet chocolate,semisweet_chocolate,3
+cinnamon sticks,cinnamon stick,cinnamon_stick,2
+rye bread,rye bread,rye_bread,2
+shortening,shortening,shortening,2
+whole wheat tortillas,wheat tortilla,wheat_tortilla,2
+bean paste,bean paste,bean_paste,2
+red bell peppers,red bell pepper,bell_pepper,2
+corriander,corriander,corriander,2
+ground flax seed,ground flax seed,ground_flax_seed,2
+old fashioned oat,old fashioned oat,old_fashioned_oat,2
+dried currants,currant,currant,2
+black tea,black tea,black_tea,2
+unsweetened coconut milk,unsweetened coconut milk,unsweetened_coconut_milk,2
+cereal,cereal,cereal,2
+ghee,ghee,ghee,2
+clove,clove,clove,2
+corn kernel,corn kernel,corn_kernel,2
+quark,quark,quark,2
+pastry flour,pastry flour,pastry_flour,2
+italian sausage,italian sausage,italian_sausage,2
+pimiento-stuffed green olives,pimiento-stuffed green olive,pimiento_stuffed_green_olive,2
+provolone cheese,provolone cheese,provolone_cheese,2
+hemp hearts,hemp heart,hemp_heart,2
+protein powder,protein powder,protein_powder,2
+vanilla almond milk,vanilla almond milk,vanilla_almond_milk,2
+quick oats,quick oat,quick_oat,2
+wheat flour,wheat flour,wheat_flour,2
+unsweetened shredded coconut,unsweetened coconut,unsweetened_coconut,2
+berry,berry,berry,2
+sweetener,sweetener,sweetener,2
+"onions, raw",onion,onion,2
+flax seeds,flax seed,flax_seed,2
+pork sausage,pork sausage,pork_sausage,2
+light coconut milk,light coconut milk,light_coconut_milk,2
+dried apricot,apricot,apricot,2
+cinnamon stick,cinnamon stick,cinnamon_stick,2
+confectioners’ sugar,confectioners sugar,confectioners_sugar,2
+whipped cream,whipped cream,whipped_cream,2
+caraway seeds,caraway seed,caraway_seed,2
+sprinkles,sprinkle,sprinkle,2
+chia seed,chia seed,chia_seed,2
+cacao,cacao,cacao,2
+sundried tomatoes,sundried tomatoe,sundried_tomatoe,2
+bisquick,bisquick,bisquick,2
+cacao powder,cacao powder,cacao_powder,2
+espresso,espresso,espresso,2
+non-dairy milk,non-dairy milk,non_dairy_milk,2
+plantain,plantain,plantain,2
+fresh orange juice,orange juice,orange_juice,2
+berries,berrie,berrie,2
+corn oil,corn oil,corn_oil,2
+jicama,jicama,jicama,2
+ramen noodles,ramen noodle,ramen_noodle,2
+blueberry,blueberry,blueberry,2
+millet,millet,millet,2
+freshly squeezed orange juice,squeezed orange juice,squeezed_orange_juice,2
+condensed milk,condensed milk,condensed_milk,2
+rolled oat,rolled oat,rolled_oat,2
+vegan butter,vegan butter,vegan_butter,2
+hemp seeds,hemp seed,hemp_seed,2
+light soy sauce,light soy sauce,light_soy_sauce,2
+table salt,table salt,salt,2
+ground turmeric,ground turmeric,ground_turmeric,2
+mixed greens,mixed green,mixed_green,2
+atta,atta,atta,2
+chilli powder,chilli powder,chilli_powder,2
+ciabatta,ciabatta,ciabatta,2
+wheat germ,wheat germ,wheat_germ,2
+jalapeno peppers,jalapeno pepper,jalapeno_pepper,2
+white onions,white onion,white_onion,2
+enchilada sauce,enchilada sauce,enchilada_sauce,2
+turkey bacon,turkey bacon,turkey_bacon,2
+salted butter,butter,butter,2
+collard greens,collard green,collard_green,2
+brown rice,brown rice,brown_rice,2
+chickpeas,chickpea,chickpea,2
+boneless skinless chicken breast,chicken breast,chicken_breast,2
+mushroom,mushroom,mushroom,2
+parmigiano-reggiano cheese,parmigiano-reggiano cheese,parmigiano_reggiano_cheese,2
+tomato purée,tomato pur e,tomato_pur_e,2
+yellow onions,yellow onion,onion,2
+green grapes,green grape,green_grape,2
+fresh tarragon,tarragon,tarragon,2
+turkey sausage,turkey sausage,turkey_sausage,2
+poultry seasoning,poultry seasoning,poultry_seasoning,2
+scallion,scallion,green_onion,2
+hamburger buns,hamburger bun,hamburger_bun,2
+turnips,turnip,turnip,2
+grapeseed oil,grapeseed oil,grapeseed_oil,2
+mayonaise,mayonaise,mayonaise,2
+baguette,baguette,baguette,2
+rigatoni,rigatoni,rigatoni,2
+sweet red pepper,sweet red pepper,bell_pepper,2
+garlic salt,garlic salt,garlic_salt,2
+red chili pepper,red chili pepper,red_chili_pepper,2
+chicken drumsticks,chicken drumstick,chicken_drumstick,2
+spice mix,spice mix,spice_mix,2
+orange bell pepper,orange bell pepper,orange_bell_pepper,2
+green chili,green chili,green_chili,2
+curry leaves,curry leave,curry_leave,2
+turkey wings,turkey wing,turkey_wing,2
+sharp cheddar,sharp cheddar,sharp_cheddar,2
+figs,fig,fig,2
+salad greens,salad green,salad_green,2
+green pea,green pea,green_pea,2
+cooked brown rice,brown rice,brown_rice,2
+baking potatoes,baking potatoe,baking_potatoe,2
+shiitake mushrooms,shiitake mushroom,shiitake_mushroom,2
+red onions,red onion,red_onion,2
+zucchinis,zucchini,zucchini,2
+red potatoes,red potatoe,red_potatoe,2
+gorgonzola cheese,gorgonzola cheese,gorgonzola_cheese,2
+cream of tartar,cream tartar,cream_tartar,2
+beef broth,beef broth,beef_broth,2
+mango chutney,mango chutney,mango_chutney,2
+tomatillos,tomatillo,tomatillo,2
+green chiles,green chile,green_chile,2
+jasmine rice,jasmine rice,jasmine_rice,2
+panko,panko,panko,2
+cans chickpeas,cans chickpea,cans_chickpea,2
+acorn squash,acorn squash,acorn_squash,2
+pepitas,pepita,pepita,2
+chicken sausage,chicken sausage,chicken_sausage,2
+rapeseed oil,rapeseed oil,rapeseed_oil,2
+harissa,harissa,harissa,2
+cream of chicken soup,cream chicken soup,cream_chicken_soup,2
+button mushroom,button mushroom,button_mushroom,2
+pepper sauce,pepper sauce,pepper_sauce,2
+haddock,haddock,haddock,2
+marinara sauce,marinara sauce,marinara_sauce,2
+tilapia,tilapia,tilapia,2
+mirin,mirin,mirin,2
+rice milk,rice milk,rice_milk,2
+reduced-sodium chicken broth,reduced-sodium chicken broth,reduced_sodium_chicken_broth,2
+farro,farro,farro,2
+pancetta,pancetta,pancetta,2
+artichoke hearts,artichoke heart,artichoke_heart,2
+bread dough,bread dough,bread_dough,2
+grapefruit,grapefruit,grapefruit,2
+fingerling,fingerling,fingerling,2
+ground turkey,ground turkey,ground_turkey,2
+cashew nuts,cashew nut,cashew_nut,2
+basil pesto,basil pesto,basil_pesto,2
+radicchio,radicchio,radicchio,2
+mustard seeds,mustard seed,mustard_seed,2
+jeera,jeera,jeera,2
+methi,methi,methi,2
+cream of celery soup,cream celery soup,cream_celery_soup,2
+lal mirch,lal mirch,lal_mirch,2
+tuna steaks,tuna steak,tuna_steak,2
+barbeque sauce,barbeque sauce,barbeque_sauce,2
+spring onion,spring onion,green_onion,2
+basmati rice,basmati rice,basmati_rice,2
+oranges,orange,orange,2
+panko breadcrumbs,panko breadcrumb,panko_breadcrumb,2
+chipotle peppers,chipotle pepper,chipotle_pepper,2
+pecorino,pecorino,pecorino,2
+marjoram,marjoram,marjoram,2
+dough,dough,dough,2
+grape tomato,grape tomato,grape_tomato,2
+cotija cheese,cotija cheese,cotija_cheese,2
+cans stewed tomatoes,cans stewed tomatoe,cans_stewed_tomatoe,2
+pineapple juice,pineapple juice,pineapple_juice,2
+reduced-fat sour cream,reduced-fat sour cream,reduced_fat_sour_cream,2
+eggplant,eggplant,eggplant,2
+macaroni,macaroni,macaroni,2
+broccoli florets,broccoli floret,broccoli_floret,2
+brussel sprouts,brussel sprout,brussel_sprout,2
+mashed potatoes,mashed potatoe,mashed_potatoe,2
+chile powder,chile powder,chile_powder,2
+fish,fish,fish,2
+italian dressing,italian dressing,italian_dressing,2
+red curry paste,red curry paste,red_curry_paste,2
+corn flour,corn flour,corn_flour,2
+half-and-half,half-and-half,half_and_half,2
+cracker crumbs,cracker crumb,cracker_crumb,2
+littleneck clams,littleneck clam,littleneck_clam,2
+refried beans,refried bean,refried_bean,2
+apricot preserves,apricot preserve,apricot_preserve,2
+garbanzo beans,garbanzo bean,garbanzo_bean,2
+peppercorns,peppercorn,peppercorn,2
+spanish onion,spanish onion,spanish_onion,2
+romano cheese,romano cheese,romano_cheese,2
+sweet cherries,sweet cherrie,sweet_cherrie,2
+iceberg lettuce,iceberg lettuce,iceberg_lettuce,2
+mint leaf,mint leaf,mint_leaf,2
+1% milk,milk,milk,2
+turkey,turkey,turkey,2
+sesame,sesame,sesame,2
+plums,plum,plum,2
+rocket,rocket,rocket,2
+fresh blueberries,blueberrie,blueberrie,2
+"boneless, skinless chicken breast",chicken breast,chicken_breast,2
+chicken thighs,chicken thigh,chicken_thigh,2
+barley,barley,barley,2
+pork chops,pork chop,pork_chop,2
+tofu,tofu,tofu,2
+beets,beet,beet,2
+whole grain bread,grain bread,grain_bread,2
+coconut sugar,coconut sugar,coconut_sugar,2
+confectioner's sugar,confectioner s sugar,confectioner_s_sugar,2
+pear,pear,pear,2
+bourbon,bourbon,bourbon,2
+fennel seeds,fennel seed,fennel_seed,2
+cake flour,cake flour,cake_flour,2
+cannoli shells,cannoli shell,cannoli_shell,2
+ruby port,ruby port,ruby_port,2
+cherries,cherrie,cherrie,2
+chocolate sandwich cookies,chocolate sandwich cookie,chocolate_sandwich_cookie,2
+rhubarb,rhubarb,rhubarb,2
+cane sugar,cane sugar,cane_sugar,2
+coffee,coffee,coffee,2
+cookies,cookie,cookie,2
+graham crackers,graham cracker,graham_cracker,2
+white chocolate,white chocolate,white_chocolate,2
+bittersweet chocolate chips,bittersweet chocolate chip,bittersweet_chocolate_chip,2
+instant coffee,instant coffee,instant_coffee,2
+coconut blossom sugar,coconut blossom sugar,coconut_blossom_sugar,2
+shredded sweetened coconut,sweetened coconut,sweetened_coconut,1
+jalapenos,jalapeno,jalapeno,1
+nutella,nutella,nutella,1
+cod fish,cod fish,cod_fish,1
+"pumpkin puree, canned",pumpkin puree,pumpkin_puree,1
+vegan yogurt,vegan yogurt,vegan_yogurt,1
+ground clove,ground clove,ground_clove,1
+raw pumpkin seeds,pumpkin seed,pumpkin_seed,1
+quaker® oats,quaker oat,quaker_oat,1
+low-fat yogurt,low-fat yogurt,low_fat_yogurt,1
+whole-wheat pastry flour,-wheat pastry flour,wheat_pastry_flour,1
+dried coconut,coconut,coconut,1
+muffin,muffin,muffin,1
+poached eggs,poached egg,poached_egg,1
+unsweetened chocolate,unsweetened chocolate,unsweetened_chocolate,1
+pancakes,pancake,pancake,1
+tea powder,tea powder,tea_powder,1
+tart apples,tart apple,tart_apple,1
+turbinado sugar,turbinado sugar,turbinado_sugar,1
+tortillas,tortilla,tortilla,1
+bacon bits,bacon bit,bacon_bit,1
+lemon thyme,lemon thyme,lemon_thyme,1
+waffles,waffle,waffle,1
+vanilla yogurt,vanilla yogurt,vanilla_yogurt,1
+steel-cut oats,steel-cut oat,steel_cut_oat,1
+skim milk,skim milk,skim_milk,1
+gluten free all purpose flour,gluten free flour,gluten_free_flour,1
+ground flaxseed,ground flaxseed,ground_flaxseed,1
+yellow cornmeal,yellow cornmeal,yellow_cornmeal,1
+mayo,mayo,mayo,1
+cooked quinoa,quinoa,quinoa,1
+old-fashioned oats,old-fashioned oat,old_fashioned_oat,1
+spreadable cheese,spreadable cheese,spreadable_cheese,1
+apricot nectar,apricot nectar,apricot_nectar,1
+ranch® dressing,ranch dressing,ranch_dressing,1
+muffin mix,muffin mix,muffin_mix,1
+salami,salami,salami,1
+pie crust,pie crust,pie_crust,1
+dry milk,dry milk,dry_milk,1
+old fashioned oats,old fashioned oat,old_fashioned_oat,1
+dinner rolls,dinner roll,dinner_roll,1
+whole-wheat flour,-wheat flour,wheat_flour,1
+peppers,pepper,black_pepper,1
+liqueur,liqueur,liqueur,1
+vanilla ice cream,vanilla ice cream,vanilla_ice_cream,1
+steel cut oats,steel cut oat,steel_cut_oat,1
+whey,whey,whey,1
+bicarbonate of soda,bicarbonate soda,bicarbonate_soda,1
+arrabbiata sauce,arrabbiata sauce,arrabbiata_sauce,1
+sugar substitute,sugar substitute,sugar_substitute,1
+egg substitute,egg substitute,egg_substitute,1
+unsweetened applesauce,unsweetened applesauce,unsweetened_applesauce,1
+jam,jam,jam,1
+oat flour,oat flour,oat_flour,1
+pumpkin pie spice,pumpkin pie spice,pumpkin_pie_spice,1
+pumpkin pie mix,pumpkin pie mix,pumpkin_pie_mix,1
+roasted/salted pumpkin seeds,roasted pumpkin seed,roasted_pumpkin_seed,1
+zuchinni,zuchinni,zuchinni,1
+quaker oat bran cereal,quaker oat bran cereal,quaker_oat_bran_cereal,1
+cashew butter,cashew butter,cashew_butter,1
+spirulina,spirulina,spirulina,1
+papaya,papaya,papaya,1
+dark chocolate chips,dark chocolate chip,dark_chocolate_chip,1
+wrap,wrap,wrap,1
+pizza dough,pizza dough,pizza_dough,1
+creme fraiche,creme fraiche,creme_fraiche,1
+fennel seed,fennel seed,fennel_seed,1
+currants,currant,currant,1
+yellow corn meal,yellow corn meal,yellow_corn_meal,1
+vidalia onion,vidalia onion,vidalia_onion,1
+chilies,chilie,chilie,1
+soymilk,soymilk,soymilk,1
+ginger [powder,ginger powder,ginger_powder,1
+smoked bacon,smoked bacon,smoked_bacon,1
+pumpkin seed,pumpkin seed,pumpkin_seed,1
+dried cherry,cherry,cherry,1
+coconut water,coconut water,coconut_water,1
+peach butter,peach butter,peach_butter,1
+candied ginger,candied ginger,candied_ginger,1
+whole milk ricotta,milk ricotta,milk_ricotta,1
+refrigerated crescent rolls,refrigerated crescent roll,refrigerated_crescent_roll,1
+chia,chia,chia,1
+all bran cereal,all bran cereal,all_bran_cereal,1
+wholemeal flour,wholemeal flour,wholemeal_flour,1
+mixed seeds,mixed seed,mixed_seed,1
+instant oats,instant oat,instant_oat,1
+powdered peanut butter,powdered peanut butter,powdered_peanut_butter,1
+sweetened shredded coconut,sweetened coconut,sweetened_coconut,1
+canned evaporated milk,evaporated milk,evaporated_milk,1
+polenta (cornmeal,polenta cornmeal,polenta_cornmeal,1
+brown rice flour,brown rice flour,brown_rice_flour,1
+food colouring,food colouring,food_colouring,1
+granola bars,granola bar,granola_bar,1
+gruyère cheese,gruy re cheese,gruy_re_cheese,1
+aquavit,aquavit,aquavit,1
+dried dill weed,dill weed,dill_weed,1
+tumeric,tumeric,tumeric,1
+stale bread,stale bread,stale_bread,1
+xo sauce,xo sauce,xo_sauce,1
+red chili peppers,red chili pepper,red_chili_pepper,1
+dried) rosemary,rosemary,rosemary,1
+low-sodium soy sauce,low-sodium soy sauce,low_sodium_soy_sauce,1
+cans diced tomatoes,cans tomatoe,cans_tomatoe,1
+green bell peppers,green bell pepper,bell_pepper,1
+cranberry,cranberry,cranberry,1
+reduced fat mayonnaise,reduced fat mayonnaise,reduced_fat_mayonnaise,1
+green peas,green pea,green_pea,1
+mesclun,mesclun,mesclun,1
+pistachio nuts,pistachio nut,pistachio_nut,1
+ground lamb,ground lamb,ground_lamb,1
+cooked spelt,spelt,spelt,1
+blanched almonds,blanched almond,blanched_almond,1
+roasted red peppers,roasted red pepper,roasted_red_pepper,1
+sourdough bread,sourdough bread,sourdough_bread,1
+snow peas,snow pea,snow_pea,1
+water chestnuts,water chestnut,water_chestnut,1
+roasted cashews,roasted cashew,roasted_cashew,1
+golden raisins,golden raisin,golden_raisin,1
+clam juice,clam juice,clam_juice,1
+clams,clam,clam,1
+white cheddar cheese,white cheddar cheese,white_cheddar_cheese,1
+french beans,french bean,french_bean,1
+lobster,lobster,lobster,1
+piment d'espelette,piment d espelette,piment_d_espelette,1
+romanesco broccoli,romanesco broccoli,romanesco_broccoli,1
+ears of corn,ears corn,ears_corn,1
+green olives,green olive,green_olive,1
+parmigiano,parmigiano,parmigiano,1
+sunflower oil,sunflower oil,sunflower_oil,1
+yoghurt,yoghurt,yoghurt,1
+gruyere cheese,gruyere cheese,gruyere_cheese,1
+"skinless, boneless chicken breast halves",chicken breast halve,chicken_breast_halve,1
+black-eyed peas,black-eyed pea,black_eyed_pea,1
+penne,penne,penne,1
+meatless spaghetti sauce,meatless spaghetti sauce,meatless_spaghetti_sauce,1
+turkey breast cutlets,turkey breast cutlet,turkey_breast_cutlet,1
+romaine,romaine,romaine,1
+fleur de sel,fleur de sel,fleur_de_sel,1
+rice noodles,rice noodle,rice_noodle,1
+flat-iron steaks,flat-iron steak,flat_iron_steak,1
+boneless veal loin,veal loin,veal_loin,1
+prosecco,prosecco,prosecco,1
+rose,rose,rose,1
+pitas,pita,pita,1
+tapenade,tapenade,tapenade,1
+baby potatoes,baby potatoe,baby_potatoe,1
+capsicum,capsicum,capsicum,1
+beetroot,beetroot,beetroot,1
+mustard oil,mustard oil,mustard_oil,1
+long-grain rice,long-grain rice,long_grain_rice,1
+serrano chile,serrano chile,serrano_chile,1
+veganaise,veganaise,veganaise,1
+bell pepper,bell pepper,bell_pepper,1
+bacon grease,bacon grease,bacon_grease,1
+chickpea flour,chickpea flour,chickpea_flour,1
+crimini mushrooms,crimini mushroom,crimini_mushroom,1
+roasted red bell peppers,roasted red bell pepper,roasted_red_bell_pepper,1
+pepperoncini,pepperoncini,pepperoncini,1
+boneless beef chuck roast,beef chuck roast,beef_chuck_roast,1
+hard rolls,hard roll,hard_roll,1
+portobello mushroom,portobello mushroom,portobello_mushroom,1
+aubergines,aubergine,aubergine,1
+courgettes,courgette,courgette,1
+oil-packed sun-dried tomatoes,oil- sun- tomatoe,oil_sun_tomatoe,1
+irish whiskey,irish whiskey,irish_whiskey,1
+catfish,catfish,catfish,1
+artichoke hearts in water,artichoke hearts in water,artichoke_hearts_in_water,1
+cooked barley,barley,barley,1
+toasted almonds,toasted almond,toasted_almond,1
+flax meal,flax meal,flax_meal,1
+mexican style,mexican style,mexican_style,1
+crawfish,crawfish,crawfish,1
+sprinkle,sprinkle,sprinkle,1
+cornish hens,cornish hen,cornish_hen,1
+red potato,red potato,red_potato,1
+squash,squash,squash,1
+halibut,halibut,halibut,1
+cooked basmati rice,basmati rice,basmati_rice,1
+mandarin orange,mandarin orange,mandarin_orange,1
+"carrots, raw",carrot,carrot,1
+"edamame, frozen, prepared",edamame prepared,edamame_prepared,1
+"pork, fresh, ground, raw",pork ground,pork_ground,1
+rosemary sprigs,rosemary sprig,rosemary_sprig,1
+tubetti,tubetti,tubetti,1
+cavolo nero,cavolo nero,cavolo_nero,1
+frozen mixed vegetables,mixed vegetable,mixed_vegetable,1
+chicken or vegetable stock,chicken or vegetable stock,chicken_or_vegetable_stock,1
+chèvre,ch vre,ch_vre,1
+olives,olive,olive,1
+self-rising flour,self-rising flour,self_rising_flour,1
+reduced sodium soy sauce,reduced sodium soy sauce,reduced_sodium_soy_sauce,1
+bone-in pork chops,bone-in pork chop,bone_in_pork_chop,1
+broad beans,broad bean,broad_bean,1
+rice wine vinegar,rice wine vinegar,rice_wine_vinegar,1
+baby greens,baby green,baby_green,1
+filets mignon,filets mignon,filets_mignon,1
+blue) cheese,blue cheese,blue_cheese,1
+sweet pickle relish,sweet pickle relish,sweet_pickle_relish,1
+clams in shells,clams in shell,clams_in_shell,1
+soda crackers,soda cracker,soda_cracker,1
+light cream,light cream,light_cream,1
+fino,fino,fino,1
+sea scallops,scallop,scallop,1
+lobster meat,lobster meat,lobster_meat,1
+jalapeños,jalape o,jalape_o,1
+sorghum,sorghum,sorghum,1
+chicken livers,chicken liver,chicken_liver,1
+oyster mushrooms,oyster mushroom,oyster_mushroom,1
+country ham,country ham,country_ham,1
+romanesco,romanesco,romanesco,1
+pork sausages,pork sausage,pork_sausage,1
+soy chorizo,soy chorizo,soy_chorizo,1
+green tomatoes,green tomatoe,green_tomatoe,1
+chestnuts,chestnut,chestnut,1
+kidney) beans,kidney bean,kidney_bean,1
+raspberry vinegar,raspberry vinegar,raspberry_vinegar,1
+celery leaves,celery leave,celery_leave,1
+canned diced tomatoes,tomatoe,tomatoe,1
+canadian bacon,canadian bacon,canadian_bacon,1
+hoagie rolls,hoagie roll,hoagie_roll,1
+muenster cheese,muenster cheese,muenster_cheese,1
+kohlrabi,kohlrabi,kohlrabi,1
+purple cabbage,purple cabbage,purple_cabbage,1
+fresno pepper,fresno pepper,fresno_pepper,1
+besan,besan,besan,1
+coriander leaves,coriander leave,coriander_leave,1
+chayotes,chayote,chayote,1
+gin,gin,gin,1
+aperol,aperol,aperol,1
+punt e mes,punt e me,punt_e_me,1
+grapefruit peel,grapefruit peel,grapefruit_peel,1
+orange soda,orange soda,orange_soda,1
+sake,sake,sake,1
+salmon roe,salmon roe,salmon_roe,1
+russet potato,russet potato,russet_potato,1
+chipotle,chipotle,chipotle,1
+rice vermicelli,rice vermicelli,rice_vermicelli,1
+sprouts,sprout,sprout,1
+onion soup,onion soup,onion_soup,1
+boneless beef sirloin steak,beef sirloin steak,beef_sirloin_steak,1
+beef flank steaks,beef flank steak,beef_flank_steak,1
+celery ribs,celery rib,celery_rib,1
+cooked shrimp,shrimp,shrimp,1
+pesto,pesto,pesto,1
+yellow peppers,yellow pepper,bell_pepper,1
+"boneless, skinless chicken-breast",chicken-breast,chicken_breast,1
+marinated artichoke,marinated artichoke,marinated_artichoke,1
+pistachio,pistachio,pistachio,1
+cornbread stuffing mix,cornbread stuffing mix,cornbread_stuffing_mix,1
+potato chips,potato chip,potato_chip,1
+pink grapefruit,pink grapefruit,pink_grapefruit,1
+smoked trout,smoked trout,smoked_trout,1
+moong dal,moong dal,moong_dal,1
+crabmeat,crabmeat,crabmeat,1
+crab boil,crab boil,crab_boil,1
+sooji,sooji,sooji,1
+dahi,dahi,dahi,1
+shimla mirch,shimla mirch,shimla_mirch,1
+tamatar,tamatar,tamatar,1
+gajar,gajar,gajar,1
+dhaniya,dhaniya,dhaniya,1
+makai,makai,makai,1
+maida,maida,maida,1
+red rice,red rice,red_rice,1
+whole wheat pasta,wheat pasta,wheat_pasta,1
+2% milk,milk,milk,1
+sausages,sausage,sausage,1
+cabbage,cabbage,cabbage,1
+green tea,green tea,green_tea,1
+whiskey,whiskey,whiskey,1
+applejack,applejack,applejack,1
+beef bouillon,beef bouillon,beef_bouillon,1
+dungeness crab,dungeness crab,dungeness_crab,1
+chile peppers,chile pepper,chile_pepper,1
+pepperoni,pepperoni,pepperoni,1
+spaghetti squash,spaghetti squash,spaghetti_squash,1
+cheese tortellini,cheese tortellini,cheese_tortellini,1
+stewing beef,stewing beef,stewing_beef,1
+green chilli,green chilli,green_chilli,1
+roast beef,roast beef,roast_beef,1
+beef mince,beef mince,beef_mince,1
+corn flakes,corn flake,corn_flake,1
+frozen hash brown potatoes,hash brown potatoe,hash_brown_potatoe,1
+condensed cream of mushroom soup,condensed cream mushroom soup,condensed_cream_mushroom_soup,1
+lima bean,lima bean,lima_bean,1
+jalapeño,jalape o,jalape_o,1
+pizza crust,pizza crust,pizza_crust,1
+evaporated milk,evaporated milk,evaporated_milk,1
+brie cheese,brie cheese,brie_cheese,1
+crackers,cracker,cracker,1
+whole wheat flour tortillas,wheat flour tortilla,wheat_flour_tortilla,1
+dried red chilies,red chilie,red_chilie,1
+crab meat,crab meat,crab_meat,1
+baby artichokes,baby artichoke,baby_artichoke,1
+passata,passata,passata,1
+hake,hake,hake,1
+striped bass,striped bass,striped_bass,1
+pears,pear,pear,1
+dried sage,sage,sage,1
+cornbread,cornbread,cornbread,1
+cherry tomato,cherry tomato,cherry_tomato,1
+cooked bacon,bacon,bacon,1
+wild mushrooms,wild mushroom,wild_mushroom,1
+low sodium chicken stock,low sodium chicken stock,low_sodium_chicken_stock,1
+chickens,chicken,chicken,1
+chevre cheese,chevre cheese,chevre_cheese,1
+honey mustard,honey mustard,honey_mustard,1
+cooked black rice,black rice,black_rice,1
+miso,miso,miso,1
+coconut-oil,coconut-oil,coconut_oil,1
+top round beef roast,top round beef roast,top_round_beef_roast,1
+meat,meat,meat,1
+beef bouillon cubes,beef bouillon cube,beef_bouillon_cube,1
+lotus root,lotus root,lotus_root,1
+crushed red chile flakes,crushed red chile flake,crushed_red_chile_flake,1
+broccoli rabe,broccoli rabe,broccoli_rabe,1
+cooked pork sausages,pork sausage,pork_sausage,1
+anchovy fillets,anchovy fillet,anchovy_fillet,1
+rotini,rotini,rotini,1
+cooked turkey,turkey,turkey,1
+stone-ground cornmeal,stone-ground cornmeal,stone_ground_cornmeal,1
+canned black beans,black bean,black_bean,1
+parmigiano reggiano,parmigiano reggiano,parmigiano_reggiano,1
+dried porcini mushrooms,porcini mushroom,porcini_mushroom,1
+skin-on chicken breasts,skin-on chicken breast,skin_on_chicken_breast,1
+tuna,tuna,tuna,1
+tomato soup,tomato soup,tomato_soup,1
+fat-free yogurt,fat-free yogurt,fat_free_yogurt,1
+breads,bread,bread,1
+pork shoulder,pork shoulder,pork_shoulder,1
+green apple,green apple,green_apple,1
+teff flour,teff flour,teff_flour,1
+pastry,pastry,pastry,1
+bartlett pears,bartlett pear,bartlett_pear,1
+chardonnay,chardonnay,chardonnay,1
+rye flour,rye flour,rye_flour,1
+hard boiled eggs,hard boiled egg,hard_boiled_egg,1
+stock,stock,stock,1
+parmigiano-reggiano,parmigiano-reggiano,parmigiano_reggiano,1
+clarified butter,clarified butter,clarified_butter,1
+black bean,black bean,black_bean,1
+olive,olive,olive,1
+angel hair pasta,angel hair pasta,angel_hair_pasta,1
+fresh breadcrumbs,breadcrumb,breadcrumb,1
+beef brisket,beef brisket,beef_brisket,1
+beef consomme,beef consomme,beef_consomme,1
+bbq sauce,bbq sauce,bbq_sauce,1
+green peppercorns,green peppercorn,green_peppercorn,1
+whole-wheat buns,-wheat bun,wheat_bun,1
+calamari,calamari,calamari,1
+chile,chile,chile,1
+0% greek yogurt,greek yogurt,greek_yogurt,1
+tuna packed in water,tuna in water,tuna_in_water,1
+long grain rice,long grain rice,long_grain_rice,1
+tomatillo,tomatillo,tomatillo,1
+green tomato,green tomato,green_tomato,1
+fat-free milk,fat-free milk,fat_free_milk,1
+sauvignon blanc,sauvignon blanc,sauvignon_blanc,1
+mussels,mussel,mussel,1
+deli roast beef,deli roast beef,deli_roast_beef,1
+mustard greens,mustard green,mustard_green,1
+jalapeño pepper,jalape o pepper,jalape_o_pepper,1
+green sweet pepper,green sweet pepper,green_sweet_pepper,1
+baguettes,baguette,baguette,1
+fried onions,fried onion,fried_onion,1
+boneless pork,pork,pork,1
+lactose-free milk,lactose-free milk,lactose_free_milk,1
+provolone,provolone,provolone,1
+vegetable bouillon,vegetable bouillon,vegetable_bouillon,1
+cashew cream,cashew cream,cashew_cream,1
+dill pickles,dill pickle,dill_pickle,1
+white beans,white bean,white_bean,1
+radish,radish,radish,1
+baby back ribs,baby back rib,baby_back_rib,1
+tuna in water,tuna in water,tuna_in_water,1
+horseradish,horseradish,horseradish,1
+ground chipotle,ground chipotle,ground_chipotle,1
+albacore tuna,albacore tuna,albacore_tuna,1
+yukon gold potato,yukon gold potato,yukon_gold_potato,1
+pimento,pimento,pimento,1
+caper,caper,caper,1
+sirloin beef,sirloin beef,sirloin_beef,1
+worchestershire sauce,worchestershire sauce,worchestershire_sauce,1
+mustard powder,mustard powder,mustard_powder,1
+orange marmalade,orange marmalade,orange_marmalade,1
+tuna steak,tuna steak,tuna_steak,1
+ahi tuna,ahi tuna,ahi_tuna,1
+tamari,tamari,tamari,1
+sesame seed,sesame seed,sesame_seed,1
+cracker,cracker,cracker,1
+gochujang,gochujang,gochujang,1
+sugar snap peas,sugar snap pea,sugar_snap_pea,1
+pizza sauce,pizza sauce,pizza_sauce,1
+french rolls,french roll,french_roll,1
+bow-tie pasta,bow-tie pasta,bow_tie_pasta,1
+watercress,watercress,watercress,1
+pork ribs,pork rib,pork_rib,1
+oysters,oyster,oyster,1
+goji berries,goji berrie,goji_berrie,1
+anchovies,anchovie,anchovie,1
+standing rib roast,standing rib roast,standing_rib_roast,1
+low-sodium beef broth,low-sodium beef broth,low_sodium_beef_broth,1
+"bulgur, cooked",bulgur,bulgur,1
+biscuits,biscuit,biscuit,1
+canned green chilies,green chilie,green_chilie,1
+pumpkin purée,pumpkin pur e,pumpkin_pur_e,1
+navy beans,navy bean,navy_bean,1
+ham bone,ham bone,ham_bone,1
+"boneless, skinless chicken breasts",chicken breast,chicken_breast,1
+whole buttermilk,buttermilk,buttermilk,1
+cornflakes,cornflake,cornflake,1
+yellow mustard seed,yellow mustard seed,yellow_mustard_seed,1
+cumin seed,cumin seed,cumin_seed,1
+chili beans,chili bean,chili_bean,1
+vital wheat gluten,vital wheat gluten,vital_wheat_gluten,1
+couscous,couscous,couscous,1
+plum sauce,plum sauce,plum_sauce,1
+sun gold,sun gold,sun_gold,1
+red beans,red bean,red_bean,1
+lean ground sirloin,lean ground sirloin,lean_ground_sirloin,1
+piece ginger,piece ginger,piece_ginger,1
+szechuan pepper,szechuan pepper,szechuan_pepper,1
+meyer lemon peel,meyer lemon peel,meyer_lemon_peel,1
+meyer lemon juice,meyer lemon juice,meyer_lemon_juice,1
+sesame seed hamburger buns,sesame seed hamburger bun,sesame_seed_hamburger_bun,1
+anaheim pepper,anaheim pepper,anaheim_pepper,1
+red pepper flake,red pepper flake,red_pepper_flakes,1
+cognac,cognac,cognac,1
+tortellini,tortellini,tortellini,1
+mustard seed,mustard seed,mustard_seed,1
+talapia,talapia,talapia,1
+dried marjoram,marjoram,marjoram,1
+fresh red chiles,red chile,red_chile,1
+bok choy,bok choy,bok_choy,1
+pieces of ginger,pieces ginger,pieces_ginger,1
+lean pork,lean pork,lean_pork,1
+prawns,prawn,prawn,1
+squid,squid,squid,1
+duck breast,duck breast,duck_breast,1
+tart cherries,tart cherrie,tart_cherrie,1
+turkey breast,turkey breast,turkey_breast,1
+poblano peppers,poblano pepper,poblano_pepper,1
+cooked black beans,black bean,black_bean,1
+canola,canola,canola,1
+single cream,single cream,single_cream,1
+clementines,clementine,clementine,1
+burrata,burrata,burrata,1
+seasoned rice vinegar,seasoned rice vinegar,seasoned_rice_vinegar,1
+dark sesame oil,dark sesame oil,dark_sesame_oil,1
+fresh chile,chile,chile,1
+sardines,sardine,sardine,1
+oyster sauce,oyster sauce,oyster_sauce,1
+great northern beans,great northern bean,great_northern_bean,1
+mangoes,mangoe,mangoe,1
+sparkling wine,sparkling wine,sparkling_wine,1
+ground chicken,ground chicken,ground_chicken,1
+boneless chuck roast,chuck roast,chuck_roast,1
+chipotle chile in adobo,chipotle chile in adobo,chipotle_chile_in_adobo,1
+canned chickpeas,chickpea,chickpea,1
+lamb stew meat,lamb stew meat,lamb_stew_meat,1
+low sodium chicken broth,low sodium chicken broth,low_sodium_chicken_broth,1
+roasted sweet red peppers,roasted sweet red pepper,roasted_sweet_red_pepper,1
+cooked white rice,white rice,white_rice,1
+roma (plum) tomatoes,roma tomatoe,roma_tomatoe,1
+colby jack cheese,colby jack cheese,colby_jack_cheese,1
+yellow pepper,yellow pepper,bell_pepper,1
+jerusalem artichokes,jerusalem artichoke,jerusalem_artichoke,1
+orecchiette,orecchiette,orecchiette,1
+savoy cabbage,savoy cabbage,savoy_cabbage,1
+low-salt vegetable stock,low-salt vegetable stock,low_salt_vegetable_stock,1
+crème fraîche,cr me fra che,cr_me_fra_che,1
+butter beans,butter bean,butter_bean,1
+red chilli,red chilli,red_chilli,1
+crabs,crab,crab,1
+demerara sugar,demerara sugar,demerara_sugar,1
+lime zest,lime zest,lime_zest,1
+red pepper powder,red pepper powder,red_pepper_powder,1
+duck fat,duck fat,duck_fat,1
+gruyere,gruyere,gruyere,1
+white cheddar,white cheddar,white_cheddar,1
+new potatoes,new potatoe,new_potatoe,1
+green peppers,green pepper,bell_pepper,1
+bratwurst,bratwurst,bratwurst,1
+baby carrots,baby carrot,baby_carrot,1
+san marzano tomatoes,san marzano tomatoe,san_marzano_tomatoe,1
+green lentils,green lentil,green_lentil,1
+olive-oil,olive-oil,olive_oil,1
+champagne vinegar,champagne vinegar,champagne_vinegar,1
+split peas,split pea,split_pea,1
+fenugreek,fenugreek,fenugreek,1
+chili pepper,chili pepper,chili_pepper,1
+dried white beans,white bean,white_bean,1
+tuna in olive oil,tuna in olive oil,tuna_in_olive_oil,1
+vegan beef,vegan beef,vegan_beef,1
+pork mince,pork mince,pork_mince,1
+hoisin sauce,hoisin sauce,hoisin_sauce,1
+grits,grit,grit,1
+cottage cheese,cottage cheese,cottage_cheese,1
+dried dill,dill,dill,1
+cremini mushroom,cremini mushroom,cremini_mushroom,1
+portobello mushrooms,portobello mushroom,portobello_mushroom,1
+rotel,rotel,rotel,1
+low-fat mayonnaise,low-fat mayonnaise,low_fat_mayonnaise,1
+eggplants,eggplant,eggplant,1
+applewood-smoked bacon,applewood-smoked bacon,applewood_smoked_bacon,1
+dry vermouth,dry vermouth,dry_vermouth,1
+smoked turkey breast,smoked turkey breast,smoked_turkey_breast,1
+sirloin tips,sirloin tip,sirloin_tip,1
+"quinoa, uncooked",quinoa uncooked,quinoa_uncooked,1
+chipotle chile,chipotle chile,chipotle_chile,1
+jalapeño peppers,jalape o pepper,jalape_o_pepper,1
+steaks,steak,steak,1
+peppermint,peppermint,peppermint,1
+kefir,kefir,kefir,1
+cranberry sauce,cranberry sauce,cranberry_sauce,1
+pie shell,pie shell,pie_shell,1
+port,port,port,1
+ice water,ice water,ice_water,1
+five spice powder,five spice powder,five_spice_powder,1
+peach,peach,peach,1
+pastry shells,pastry shell,pastry_shell,1
+lemon peel,lemon peel,lemon_peel,1
+cornbread & muffin mix,cornbread muffin mix,cornbread_muffin_mix,1
+canned pumpkin,pumpkin,pumpkin,1
+shortbread cookies,shortbread cookie,shortbread_cookie,1
+macadamias,macadamia,macadamia,1
+raw sugar,sugar,sugar,1
+amaretto,amaretto,amaretto,1
+oyster crackers,oyster cracker,oyster_cracker,1
+macadamia nuts,macadamia nut,macadamia_nut,1
+all spice,all spice,all_spice,1
+malt syrup,malt syrup,malt_syrup,1
+graham cracker crust,graham cracker crust,graham_cracker_crust,1
+cake mix,cake mix,cake_mix,1
+syrup,syrup,syrup,1
+cooked rice,rice,rice,1
+vanilla custard,vanilla custard,vanilla_custard,1
+ice cream,ice cream,ice_cream,1
+chocolate chip cookies,chocolate chip cookie,chocolate_chip_cookie,1
+lemons (zest,lemons zest,lemons_zest,1
+raspberry,raspberry,raspberry,1
+earth balance,earth balance,earth_balance,1
+miso paste,miso paste,miso_paste,1
+chive,chive,chive,1
+sultanas,sultana,sultana,1
+superfine sugar,superfine sugar,superfine_sugar,1
+almond meal/flour,almond meal flour,almond_meal_flour,1
+mascarpone,mascarpone,mascarpone,1
+sheep's milk ricotta cheese,sheep s milk ricotta cheese,sheep_s_milk_ricotta_cheese,1
+rice cereal,rice cereal,rice_cereal,1
+baking chocolate,baking chocolate,baking_chocolate,1
+oreo cookies,oreo cookie,oreo_cookie,1
+vanilla cake mix,vanilla cake mix,vanilla_cake_mix,1
+oreos,oreo,oreo,1
+goldfish,goldfish,goldfish,1
+pepper jack,pepper jack,pepper_jack,1
+guacamole,guacamole,guacamole,1
+phyllo pastry,phyllo pastry,phyllo_pastry,1
+seedless watermelon,seedless watermelon,seedless_watermelon,1
+seltzer,seltzer,seltzer,1
+semolina flour,semolina flour,semolina_flour,1
+matcha,matcha,matcha,1
+milk chocolate,milk chocolate,milk_chocolate,1
+strawberry jam,strawberry jam,strawberry_jam,1
+star-anise,star-anise,star_anise,1
+pepita,pepita,pepita,1
+dried cranberry,cranberry,cranberry,1
+canned pears,pear,pear,1
+cornflour,cornflour,cornflour,1
+dried fig,fig,fig,1
+double crust pie,double crust pie,double_crust_pie,1
+white chocolate chips,white chocolate chip,white_chocolate_chip,1
+mascarpone cheese,mascarpone cheese,mascarpone_cheese,1
+instant vanilla pudding mix,instant vanilla pudding mix,instant_vanilla_pudding_mix,1
+chocolate cream-filled sandwich cookies,chocolate cream-filled sandwich cookie,chocolate_cream_filled_sandwich_cookie,1
+chocolate crumb crust,chocolate crumb crust,chocolate_crumb_crust,1
+chilli flake,chilli flake,chilli_flake,1
+corn meal,corn meal,corn_meal,1
+starch,starch,starch,1
+vegan margarine,vegan margarine,vegan_margarine,1
+vegan dark chocolate,vegan dark chocolate,vegan_dark_chocolate,1
+sorghum flour,sorghum flour,sorghum_flour,1
+confectioners,confectioner,confectioner,1
+coconut flakes,coconut flake,coconut_flake,1
+matzo crackers,matzo cracker,matzo_cracker,1
+toffee bits,toffee bit,toffee_bit,1
+salted peanuts,peanut,peanut,1
+raw pumpkin seed,pumpkin seed,pumpkin_seed,1
+raw sunflower seed,sunflower seed,sunflower_seed,1
+white chocolate chip,white chocolate chip,white_chocolate_chip,1
+pumpkin spice,pumpkin spice,pumpkin_spice,1
+granulated garlic,granulated garlic,granulated_garlic,1
+sunflower seed,sunflower seed,sunflower_seed,1
+hemp protein powder,hemp protein powder,hemp_protein_powder,1
+nuts,nut,nut,1
+fresh blueberry,blueberry,blueberry,1
+gluten free flour,gluten free flour,gluten_free_flour,1
+velveeta,velveeta,velveeta,1
+ritz crackers,ritz cracker,ritz_cracker,1
+cilantro leaf,cilantro leaf,cilantro_leaf,1
+mincemeat,mincemeat,mincemeat,1
+pastry shell,pastry shell,pastry_shell,1
+mangos,mango,mango,1
+truffles,truffle,truffle,1
+wonton wrappers,wonton wrapper,wonton_wrapper,1
+splenda,splenda,splenda,1
+caramels,caramel,caramel,1
+chicory,chicory,chicory,1
+white cake mix,white cake mix,white_cake_mix,1
+oreo,oreo,oreo,1
+semi-sweet chocolate,semi-sweet chocolate,semi_sweet_chocolate,1
+grenadine,grenadine,grenadine,1
+candy,candy,candy,1
+pretzel,pretzel,pretzel,1
+popcorn kernels,popcorn kernel,popcorn_kernel,1
+apple butter,apple butter,apple_butter,1
+italian bread,italian bread,italian_bread,1
+spearmint,spearmint,spearmint,1
+light-brown sugar,light-brown sugar,light_brown_sugar,1
+light corn syrup,light corn syrup,light_corn_syrup,1
+pudding mix,pudding mix,pudding_mix,1
+rice chex cereal,rice chex cereal,rice_chex_cereal,1
